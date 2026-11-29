@@ -83,7 +83,8 @@
             "Electrolytes",
             "Serum Uric Acid"
           ],
-          "core_package_code": "EHP"
+          "core_package_code": "EHP",
+          "description": "The Executive Home checks, plus HIV, electrolytes and uric acid. Sample collected at your door."
         }
       ]
     },
@@ -386,7 +387,8 @@
             "Serum Uric Acid",
             "Serum Phosphorous"
           ],
-          "core_package_code": "SFPB"
+          "core_package_code": "SFPB",
+          "description": "The Fitness (Male) panel plus a whole-body DEXA for body composition."
         },
         {
           "name": "Fitness & Body Composition (Female)",
@@ -424,7 +426,8 @@
             "Thyroid Stimulating Hormone (TSH)",
             "Serum Uric Acid"
           ],
-          "core_package_code": "FP2B"
+          "core_package_code": "FP2B",
+          "description": "The Fitness (Female) panel plus a whole-body DEXA for body composition."
         }
       ]
     },
@@ -685,7 +688,7 @@
           "parameters": 75,
           "price": 8499,
           "is_most_booked": true,
-          "description": "Specially curated for women’s preventive care including ovarian cancer screening, bone density and Mammogram.",
+          "description": "A full panel with sugar, lipids, thyroid, vitamins, CA-125, a Pap smear and an abdomen ultrasound, plus a bone density scan or a mammogram.",
           "tests": [
             "CBC (Complete Blood Count)",
             "ESR",
@@ -816,7 +819,8 @@
             "Hepatitis C Antibody",
             "VDRL (Syphilis)"
           ],
-          "core_package_code": "STDS"
+          "core_package_code": "STDS",
+          "description": "Hepatitis B, hepatitis C, HIV, syphilis (RPR and TPHA)."
         },
         {
           "name": "STD Advanced",
@@ -838,7 +842,8 @@
             "Herpes Simplex Virus (HSV) IgG IgM",
             "TPHA"
           ],
-          "core_package_code": "STDA"
+          "core_package_code": "STDA",
+          "description": "The basic screen plus chlamydia IgM and herpes (HSV 1 and 2)."
         }
       ]
     }
