@@ -302,7 +302,13 @@
             "CPK - Creatinine Kinase",
             "Testosterone",
             "Urine Protein Creatinine Ratio"
-          ]
+          ],
+          "promo": {
+            "label": "Winter Deal of the Month",
+            "individual_price": 11150,
+            "starts": "2026-11-29",
+            "ends": "2027-01-31"
+          }
         },
         {
           "name": "Fitness (Female)",
@@ -337,7 +343,13 @@
             "Urine Protein Creatinine Ratio",
             "Ferritin",
             "Thyroid Stimulating Hormone (TSH)"
-          ]
+          ],
+          "promo": {
+            "label": "Winter Deal of the Month",
+            "individual_price": 11350,
+            "starts": "2026-11-29",
+            "ends": "2027-01-31"
+          }
         },
         {
           "name": "Fitness & Body Composition (Male)",

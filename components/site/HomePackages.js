@@ -10,6 +10,7 @@ import { Card } from "@/components/ui/card";
 import { Chip, TwContainer } from "@/components/site/tw-layout";
 import defaultPackagesData from "@/data/health-packages.json";
 import { audienceFilters, extraCategoryIcons, packageGuidance } from "@/data/packageGuidance";
+import PromoPrice from "@/components/site/PromoPrice";
 import { sortPackages } from "@/lib/packageOrdering";
 import { readCartItems, saveCartItems } from "@/lib/cart";
 import { trackEvent } from "@/lib/analytics";
@@ -143,6 +144,7 @@ function PackageCard({ pkg, guide, data, inCart, onAdd, centre = false }) {
             {guide.detailsLabel || "Full details"}
           </Link>
         </div>
+        <PromoPrice variant={variant} className="mt-1" />
         {added ? (
           <Button as={Link} href="/cart" size="md" variant="outline" className="mt-3 w-full" leftIcon={<BsCartCheck />}>
             In cart · View cart

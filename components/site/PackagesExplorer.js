@@ -15,6 +15,7 @@ import defaultPackagesData from "@/data/health-packages.json";
 import { siteConfig } from "@/data/siteConfig";
 import { readCartItems, saveCartItems } from "@/lib/cart";
 import { trackEvent } from "@/lib/analytics";
+import PromoPrice from "@/components/site/PromoPrice";
 import { sortPackages, sortPackageVariants } from "@/lib/packageOrdering";
 import { cn } from "@/lib/utils";
 
@@ -834,6 +835,7 @@ export default function PackagesExplorer() {
                       <p className="font-bold text-[var(--sdrc-orange)]">INR {Number(variant.price).toLocaleString("en-IN")}</p>
                       <p className="text-xs text-slate-500">{variant.parameters} parameters</p>
                     </div>
+                    <PromoPrice variant={variant} className="mt-2" />
                     <div className="mt-2 flex">
                       <VisitBadge homeCollection={variant.home_collection} />
                     </div>
