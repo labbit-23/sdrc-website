@@ -10,6 +10,7 @@ import { Card } from "@/components/ui/card";
 import { Chip, TwContainer } from "@/components/site/tw-layout";
 import defaultPackagesData from "@/data/health-packages.json";
 import { audienceFilters, extraCategoryIcons, packageGuidance } from "@/data/packageGuidance";
+import { sortPackages } from "@/lib/packageOrdering";
 import { readCartItems, saveCartItems } from "@/lib/cart";
 import { trackEvent } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
@@ -176,7 +177,7 @@ export default function HomePackages() {
 
   const cards = useMemo(
     () =>
-      (data.packages || [])
+      sortPackages(data.packages || [])
         .flatMap((p) => {
           const out = [];
           if (packageGuidance[p.name] && (p.variants || []).some((v) => v.home_collection)) out.push({ pkg: p, guide: packageGuidance[p.name], centre: false });

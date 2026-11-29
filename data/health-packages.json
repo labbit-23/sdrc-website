@@ -236,7 +236,7 @@
     },
     {
       "name": "Stress Wellness Checkup",
-      "display_order": 10,
+      "display_order": 9,
       "description": "Focused package to evaluate stress-related health parameters.",
       "variants": [
         {
@@ -267,7 +267,7 @@
     },
     {
       "name": "Fitness Profile",
-      "display_order": 8,
+      "display_order": 10,
       "description": "Ideal for athletes and fitness enthusiasts including stress level monitoring.",
       "variants": [
         {
@@ -339,14 +339,45 @@
           ]
         },
         {
-          "name": "Fitness & Body Composition Profile",
-          "parameters": 33,
+          "name": "Fitness & Body Composition (Male)",
+          "parameters": 35,
           "price": 5999,
-          "description": "Add-on variant combining Fitness package (Male/Female) with Full Body DEXA for body composition and BMD assessment.",
-          "addon_for": [
-            "Fitness (Male)",
-            "Fitness (Female)"
+          "tests": [
+            "CBC (Complete Blood Count)",
+            "Fasting Blood Sugar",
+            "HbA1c",
+            "Lipid Profile*",
+            "Liver Function Tests*",
+            "Creatinine",
+            "Urea",
+            "Electrolytes",
+            "Iron, Total Iron Binding Capacity",
+            "Calcium",
+            "Magnesium",
+            "Urine Protein Creatinine Ratio",
+            "Cortisol - Stress Hormone",
+            "Insulin Resistance - Fasting (HOMA)",
+            "CPK - Creatinine Kinase",
+            "Testosterone",
+            "Vitamin D (25-OH)",
+            "Vitamin B12",
+            "Urinalysis",
+            "Serum Uric Acid",
+            "Serum Phosphorous",
+            "Whole Body DEXA Scan"
           ],
+          "home_collection": false,
+          "key_inclusions": [
+            "Whole Body DEXA Scan",
+            "Testosterone",
+            "Serum Uric Acid",
+            "Serum Phosphorous"
+          ]
+        },
+        {
+          "name": "Fitness & Body Composition (Female)",
+          "parameters": 35,
+          "price": 5999,
           "tests": [
             "CBC (Complete Blood Count)",
             "Fasting Blood Sugar",
@@ -366,22 +397,25 @@
             "Vitamin D (25-OH)",
             "Vitamin B12",
             "Urinalysis",
+            "Ferritin",
+            "Thyroid Stimulating Hormone (TSH)",
             "Serum Uric Acid",
             "Serum Phosphorous",
             "Whole Body DEXA Scan"
           ],
           "home_collection": false,
-          "sample_report_url": "/dexa-body-composition",
           "key_inclusions": [
-            "DEXA Whole Body Composition Analysis",
-            "Fitness Profile (gender specific)"
+            "Whole Body DEXA Scan",
+            "Ferritin",
+            "Thyroid Stimulating Hormone (TSH)",
+            "Serum Uric Acid"
           ]
         }
       ]
     },
     {
       "name": "Hair Fall Profile",
-      "display_order": 9,
+      "display_order": 8,
       "id": "001",
       "description": "Investigates nutritional deficiencies and causes of hair loss.",
       "variants": [
@@ -835,7 +869,6 @@
     "Electrolytes": "Kidney",
     "Cholesterol": "Cardiac",
     "Urea": "Kidney",
-    "Serum Uric Acid": "Kidney",
     "Vitamin D (25-OH)": "Vitamins",
     "Vitamin D": "Vitamins",
     "Vitamin B12": "Vitamins",
