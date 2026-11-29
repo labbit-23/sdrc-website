@@ -82,7 +82,8 @@
             "Thyroid Stimulating Hormone (TSH)",
             "Electrolytes",
             "Serum Uric Acid"
-          ]
+          ],
+          "core_package_code": "EHP"
         }
       ]
     },
@@ -372,7 +373,8 @@
             "Testosterone",
             "Serum Uric Acid",
             "Serum Phosphorous"
-          ]
+          ],
+          "core_package_code": "SFPB"
         },
         {
           "name": "Fitness & Body Composition (Female)",
@@ -409,7 +411,8 @@
             "Ferritin",
             "Thyroid Stimulating Hormone (TSH)",
             "Serum Uric Acid"
-          ]
+          ],
+          "core_package_code": "FP2B"
         }
       ]
     },
@@ -478,7 +481,8 @@
             "Ferritin",
             "Thyroid Function Tests (T3 T4 TSH)",
             "Vitamin D (25-OH)"
-          ]
+          ],
+          "core_package_code": "HFPA"
         }
       ]
     },
@@ -799,7 +803,8 @@
             "Hepatitis B Surface Antigen",
             "Hepatitis C Antibody",
             "VDRL (Syphilis)"
-          ]
+          ],
+          "core_package_code": "STDS"
         },
         {
           "name": "STD Advanced",
@@ -820,7 +825,8 @@
             "Chlamydia IgM",
             "Herpes Simplex Virus (HSV) IgG IgM",
             "TPHA"
-          ]
+          ],
+          "core_package_code": "STDA"
         }
       ]
     }
