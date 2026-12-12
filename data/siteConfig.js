@@ -7,7 +7,7 @@ const env = {
 
 export const siteConfig = {
   brand: "SDRC Diagnostics",
-  phoneDisplay: "+91 80 6545 3111",
+  phoneDisplay: "080 6545 3111",
   phoneTel: "+918065453111",
   phoneSchema: "+91-80-6545-3111", // same number, in the format used for search-engine business data
   // Previous number, kept as a fallback line
@@ -44,7 +44,8 @@ export const siteConfig = {
     certUrl: "/assets/SDRC-NABL-Certificate.pdf"
   },
   addressShort: "101, Jade Arcade (Corporate Block), Paradise, MG Road, Secunderabad",
-  physiotherapyEnabled: true
+  physiotherapyEnabled: true,
+  functionalMedicineEnabled: true
 };
 
 export const navItems = [
@@ -53,6 +54,7 @@ export const navItems = [
   { href: "/packages", label: "Packages" },
   { href: "/about", label: "About" },
   { href: "/accreditation", label: "Accreditation" },
+  { href: "/functional-medicine", label: "IV Infusion", flag: "functionalMedicineEnabled" },
   { href: "/physiotherapy", label: "Physiotherapy", flag: "physiotherapyEnabled" },
   { href: "/contact", label: "Contact" }
 ];

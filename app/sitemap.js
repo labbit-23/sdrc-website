@@ -8,6 +8,7 @@ const routes = [
   { path: "/about", priority: 0.7, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
   { path: "/accreditation", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/functional-medicine", priority: 0.7, changeFrequency: "monthly" },
   { path: "/physiotherapy", priority: 0.7, changeFrequency: "weekly" },
   { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" },
   { path: "/tnc", priority: 0.4, changeFrequency: "yearly" },

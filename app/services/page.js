@@ -377,6 +377,22 @@ export default function ServicesPage() {
         </VStack>
       </Container>
 
+      {siteConfig.functionalMedicineEnabled ? (
+        <Container maxW="1200px" py={2}>
+          <Box className="soft-card" p={5} style={{ borderTop: "3px solid #008f82" }}>
+            <Text fontWeight="700" color="gray.800">Functional medicine: IV infusion (enquiry only)</Text>
+            <Text fontSize="sm" color="gray.600" mt={2}>
+              Doctor-designed infusion plans, given only after a doctor&apos;s assessment, with progress reviewed by repeating the relevant tests.
+            </Text>
+            <Box mt={3}>
+              <Link href="/functional-medicine">
+                <Text fontSize="xs" fontWeight="700" color="teal.700" textDecoration="underline">See how it works</Text>
+              </Link>
+            </Box>
+          </Box>
+        </Container>
+      ) : null}
+
       <Container maxW="1200px" py={4}>
         <Box textAlign="center" mt={2} mb={10}>
           <Heading size="lg" mb={3}>
