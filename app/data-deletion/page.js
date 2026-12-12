@@ -42,7 +42,7 @@ export default function DataDeletionPage() {
             <ul className="mt-2 flex flex-col gap-2">
               <li className="text-sm leading-7 text-slate-700">• Enquiry messages on WhatsApp, Instagram and Messenger are deleted after 12 months in any case. You can ask us to delete them sooner.</li>
               <li className="text-sm leading-7 text-slate-700">• Medical records and reports that the law requires a diagnostic laboratory to keep stay with us for the period the law requires, then are deleted or anonymised. See sections 9 and 13 of our <Link href="/privacy-policy" className="text-[var(--sdrc-teal-deep)] underline">Privacy Policy</Link>.</li>
-              <li className="text-sm leading-7 text-slate-700">• Messages stored by Meta (WhatsApp, Instagram, Messenger) are controlled by Meta. You can delete them in the app, and Meta's privacy policy applies to them.</li>
+              <li className="text-sm leading-7 text-slate-700">• Messages stored by Meta (WhatsApp, Instagram, Messenger) are controlled by Meta. You can delete them in the app, and Meta&apos;s privacy policy applies to them.</li>
             </ul>
           </div>
           <div>
