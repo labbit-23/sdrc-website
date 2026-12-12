@@ -94,6 +94,8 @@ export default function SiteFooter() {
               <span>•</span>
               <FooterLink href="/privacy-policy">Privacy Policy</FooterLink>
               <span>•</span>
+              <FooterLink href="/data-deletion">Data Deletion</FooterLink>
+              <span>•</span>
               <FooterLink href="/tnc">Terms &amp; Conditions</FooterLink>
               <span>•</span>
               <FooterLink href="/refund-policy">Refunds &amp; Cancellations</FooterLink>
