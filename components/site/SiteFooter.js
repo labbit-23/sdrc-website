@@ -68,6 +68,7 @@ export default function SiteFooter() {
             <FooterLink href="/">Home</FooterLink>
             <FooterLink href="/services">Services</FooterLink>
             <FooterLink href="/packages">Health Packages</FooterLink>
+            {siteConfig.functionalMedicineEnabled ? <FooterLink href="/functional-medicine">IV Infusion enquiry</FooterLink> : null}
             <FooterLink href="/about">About SDRC</FooterLink>
             <FooterLink href="/contact">Contact</FooterLink>
             <FooterLink href={siteConfig.feedbackUrl}>Feedback form</FooterLink>

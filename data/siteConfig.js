@@ -54,7 +54,6 @@ export const navItems = [
   { href: "/packages", label: "Packages" },
   { href: "/about", label: "About" },
   { href: "/accreditation", label: "Accreditation" },
-  { href: "/functional-medicine", label: "IV Infusion", flag: "functionalMedicineEnabled" },
   { href: "/physiotherapy", label: "Physiotherapy", flag: "physiotherapyEnabled" },
   { href: "/contact", label: "Contact" }
 ];
