@@ -52,7 +52,7 @@ const branchSchemas = [
 
 export const metadata = {
   title: "Contact & Locations",
-  description: "Contact SDRC Diagnostics at Jade Arcade, Paradise, Secunderabad, Hyderabad, Telangana — +91 80 6545 3111 (or 040 6600 4200). Collection centres at SD Road, West Marredpally and Yapral. Book appointments, request home collection or download reports via WhatsApp.",
+  description: "Contact SDRC Diagnostics at Jade Arcade, Paradise, Secunderabad, Hyderabad, Telangana — 080 6545 3111 (or 040 6600 4200). Collection centres at SD Road, West Marredpally and Yapral. Book appointments, request home collection or download reports via WhatsApp.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact SDRC Diagnostics | Secunderabad",
