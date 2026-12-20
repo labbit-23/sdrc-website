@@ -68,7 +68,7 @@ export default function ContactPage() {
                 <Link href="mailto:info@sdrc.in">info@sdrc.in</Link>
               </ContactCard>
             </div>
-            <Button as={Link} href="/feedback" variant="outline" size="sm" className="mt-5">
+            <Button as={Link} href={siteConfig.feedbackUrl} variant="outline" size="sm" className="mt-5">
               Share Feedback
             </Button>
           </div>

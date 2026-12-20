@@ -19,7 +19,7 @@ export const siteConfig = {
   quickBookingUrl: "/home-visit",
   reportsUrl: env.reportsUrl || "http://120.138.8.37:9999/shivam/onlinereporting/index.jsp",
   patientAppUrl: env.patientAppUrl || "https://app.sdrc.in",
-  feedbackUrl: "/feedback",
+  feedbackUrl: "/feedbacks",
   social: {
     facebook: "https://facebook.com/sdrc.in",
     instagram: "https://instagram.com/sdrc.in",
