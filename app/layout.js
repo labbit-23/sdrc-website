@@ -8,7 +8,7 @@ import RouteAnalytics from "@/components/site/RouteAnalytics";
 export const metadata = {
   metadataBase: new URL("https://sdrc.in"),
   title: {
-    default: "SDRC Diagnostics",
+    default: "SDRC Diagnostics | Diagnostic Centre in Secunderabad",
     template: "%s | SDRC Diagnostics"
   },
   description: "Advanced diagnostic centre at Jade Arcade, Secunderabad, Hyderabad, Telangana.",

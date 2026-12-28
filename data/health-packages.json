@@ -574,11 +574,13 @@
             "Fasting Blood Sugar",
             "Post Prandial Blood Sugar",
             "HbA1c",
+            "eAG (Estimated Average Glucose)",
             "Creatinine"
           ],
           "home_collection": true,
           "key_inclusions": [
             "HbA1c",
+            "eAG (Estimated Average Glucose)",
             "Fasting Blood Sugar",
             "Post Prandial Blood Sugar",
             "Creatinine"
