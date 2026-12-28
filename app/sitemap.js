@@ -12,6 +12,7 @@ const routes = [
   { path: "/physiotherapy", priority: 0.7, changeFrequency: "weekly" },
   { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" },
   { path: "/tnc", priority: 0.4, changeFrequency: "yearly" },
+  { path: "/data-deletion", priority: 0.3, changeFrequency: "yearly" },
   { path: "/refund-policy", priority: 0.4, changeFrequency: "yearly" }
 ];
 

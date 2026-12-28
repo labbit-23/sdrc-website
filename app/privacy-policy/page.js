@@ -113,7 +113,7 @@ const policySections = [
     title: "11. Grievance and Contact",
     paragraphs: [
       "Patients may raise queries, concerns, or complaints related to data privacy and protection by contacting our designated Data Protection Officer (DPO):",
-      "Data Protection Officer (DPO)\nSDRC Diagnostics LLP\nEmail: support@sdrc.in",
+      "Data Protection Officer and Grievance Officer: Rency Varghese\nSDRC Diagnostics LLP\nEmail: support@sdrc.in",
       "All grievances will be acknowledged within 7 working days and we aim to resolve them within 30 working days in line with the Digital Personal Data Protection Act, 2023 and applicable regulatory guidance."
     ]
   },
@@ -131,7 +131,16 @@ const policySections = [
     ]
   },
   {
-    title: "13. Updates to This Policy",
+    title: "13. Messages on WhatsApp, Instagram and Messenger",
+    paragraphs: [
+      "If you message SDRC on WhatsApp, Instagram or Facebook Messenger, we receive your name or profile name, the message you send and any files you share, for example a prescription.",
+      "We use them to answer your enquiry, book your visit and send reports. Please do not send medical details you would not want a member of our team to read. Messages are handled by our staff, and the platform you use (Meta) also processes them under its own privacy policy.",
+      "We keep enquiry messages on WhatsApp, Instagram and Messenger for 12 months, then delete them. Reports and records follow the retention rules in section 9.",
+      "You can ask us to delete your messages and any personal data we hold, subject to legal retention requirements. See our data deletion page at sdrc.in/data-deletion."
+    ]
+  },
+  {
+    title: "14. Updates to This Policy",
     paragraphs: [
       "SDRC reserves the right to modify, amend or update this Privacy Policy from time to time to reflect changes in law, regulatory guidance, technology or operational practices. Updated versions will be made available at sdrc.in/privacy-policy.",
       "Continued use of SDRC services after such updates will be deemed as acceptance of the revised terms, to the extent permitted by applicable law."
