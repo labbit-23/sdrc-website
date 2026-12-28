@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 const steps = [
-  "Email support@sdrc.in (or info@sdrc.in) from the email address linked to your account, or message us from the WhatsApp number you used with SDRC.",
+  "Email support@sdrc.in from the email address linked to your account, or message us from the WhatsApp number you used with SDRC.",
   "Tell us your name and the mobile number or email you used, and whether you want us to delete your enquiry messages, your personal data, or both.",
   "We confirm who you are, so that nobody can delete someone else's data.",
   "We delete your enquiry messages and any personal data we do not need to keep, and tell you what we must keep by law.",
