@@ -4,6 +4,7 @@ import Providers from "./providers";
 import SiteHeader from "@/components/site/SiteHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 import RouteAnalytics from "@/components/site/RouteAnalytics";
+import ConsentBanner from "@/components/site/ConsentBanner";
 
 export const metadata = {
   metadataBase: new URL("https://sdrc.in"),
@@ -141,6 +142,7 @@ export default function RootLayout({ children }) {
           <SiteHeader />
           <main>{children}</main>
           <SiteFooter />
+          <ConsentBanner />
         </Providers>
       </body>
     </html>

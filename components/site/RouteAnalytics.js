@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { trackEvent, captureTrackingIds } from "@/lib/analytics";
+import { gaEvent, gaPageView } from "@/lib/ga";
 
 export default function RouteAnalytics() {
   const pathname = usePathname();
@@ -25,6 +26,8 @@ export default function RouteAnalytics() {
       if (!name) return;
       const placement = a.closest("[data-track]")?.getAttribute("data-track") || a.closest("section,header,footer")?.tagName?.toLowerCase() || "page";
       trackEvent(name, { placement, label: (a.textContent || "").trim().slice(0, 60) });
+      // GA gets only the event type and where on the page it was, no link text, numbers or URLs.
+      gaEvent(name, { placement });
     }
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);
@@ -33,6 +36,7 @@ export default function RouteAnalytics() {
   useEffect(() => {
     if (!pathname) return;
     trackEvent("page_view", { page_type: "route" }, { pagePath: pathname });
+    gaPageView(pathname); // does nothing until the visitor has accepted; loadGa sends the first view itself
   }, [pathname]);
 
   return null;
