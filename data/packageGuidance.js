@@ -17,6 +17,7 @@ export const packageGuidance = {
     history: ["Tiredness or low energy", "Vegetarian diet", "Little sun exposure"],
   },
   "Fitness Profile": {
+    title: "Fitness Profile – Home",
     tagline: "For gym-goers and active people",
     age: "18 – 45 yrs",
     audience: ["young", "adult"],
@@ -55,6 +56,7 @@ export const packageGuidance = {
 
 // Featured centre-visit package (DEXA scan needs the machine, so no home collection). Keyed "<package name>|centre".
 packageGuidance["Fitness Profile|centre"] = {
+  title: "Fitness Profile – Centre Visit with DEXA",
   tagline: "Fitness blood panel + DEXA body scan",
   age: "18 – 60 yrs",
   audience: ["young", "adult", "senior"],

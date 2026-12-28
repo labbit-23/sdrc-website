@@ -51,7 +51,7 @@ function PackageCard({ pkg, guide, data, inCart, onAdd, centre = false }) {
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-[.07em] text-[var(--sdrc-orange)]">{guide.tagline}</p>
-          <h3 className="mt-1 text-lg font-bold leading-tight text-slate-800">{pkg.name}</h3>
+          <h3 className="mt-1 text-lg font-bold leading-tight text-slate-800">{guide.title || pkg.name}</h3>
         </div>
         <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[var(--sdrc-teal-soft)] px-2.5 py-1 text-[11px] font-bold text-[var(--sdrc-teal-deep)]">
           {centre ? <FiMapPin /> : <FiHome />} {centre ? "Centre visit" : "Home"}
