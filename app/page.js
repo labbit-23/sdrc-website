@@ -39,9 +39,16 @@ function QuickLink({ href, title, label, children, className = "", dark = false 
 }
 
 export default function HomePage() {
-  // Shown as a fixed value in the server HTML (it used to count up from 0, so crawlers and slow loads saw "0+").
-  const reportCount = 1000;
+  // The server HTML carries the real value (1,000+) so crawlers and slow loads never see "0+"; in the browser it counts up from 0 to it.
+  const [reportCount, setReportCount] = useState(1000);
   const promo = getCurrentPromo();
+
+  useEffect(() => {
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return undefined;
+    const start = performance.now(); const duration = 1400; let frame = 0;
+    const tick = (now) => { const progress = Math.min((now - start) / duration, 1); setReportCount(Math.round(1000 * (1 - Math.pow(1 - progress, 3)))); if (progress < 1) frame = requestAnimationFrame(tick); };
+    frame = requestAnimationFrame(tick); return () => cancelAnimationFrame(frame);
+  }, []);
 
 
   return <>
