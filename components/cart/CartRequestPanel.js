@@ -7,6 +7,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { BsBuilding } from "react-icons/bs";
 import { siteConfig } from "@/data/siteConfig";
 import VisitDateTimeSelector from "@/components/booking/VisitDateTimeSelector";
+import { gaEvent } from "@/lib/ga";
 import { trackEvent } from "@/lib/analytics";
 import { buildAppHandoffUrl } from "@/lib/appHandoff";
 import { Button } from "@/components/ui/button";
@@ -378,6 +379,7 @@ export default function CartRequestPanel({
       </div>
 
       <div className="mt-5 grid gap-6 lg:grid-cols-2">
+        {homeVisitRequested ? (
         <div className="rounded-lg border border-slate-100 bg-white p-4">
           <div className="flex flex-col gap-2">
           <Input
@@ -427,6 +429,7 @@ export default function CartRequestPanel({
           />
           </div>
         </div>
+        ) : null}
         <div className="rounded-lg border border-slate-100 bg-white p-4">
           {showCenterVisitAdvisory ? (
             <p className="mt-1 text-xs text-orange-600">
@@ -452,23 +455,35 @@ export default function CartRequestPanel({
             as={Link}
             href={buildAppHandoffUrl(cartItems, { home: homeVisitRequested, pin: chargeShown ? homeCharge.pincode : undefined })}
             className="mt-3 w-full"
-            onClick={() => trackEvent("app_checkout_click", { source, item_count: cartItems.length }, { pagePath: source })}
+            onClick={() => {
+              trackEvent("app_checkout_click", { source, item_count: cartItems.length }, { pagePath: source });
+              // GA funnel step: cart value and visit type only, no patient details.
+              gaEvent("begin_checkout", { currency: "INR", value: subtotal, item_count: cartItems.length, visit_type: homeVisitRequested ? "home" : "centre" });
+            }}
           >
             Sign in to pay and continue
           </Button>
           <p className="mt-1 text-center text-xs text-slate-500">Opens the SDRC Health app. Sign in with an OTP, pick your slot and pay online.</p>
-          <p className="mt-3 text-center text-xs font-semibold text-slate-500">or send us a request and we will call you</p>
-          <Button
-            variant="outline"
-            className="mt-2 w-full"
-            onClick={sendCartRequest}
-            disabled={formBusy}
-          >
-            {isSubmitting ? "Sending..." : "Send Request to Lab"}
-          </Button>
-          <p className="mt-2 text-xs text-slate-600">
-            * Prices shown are indicative. Final pricing and test availability are confirmed by the lab team after request review, including sample requirements and legacy/repeat test mappings.
-          </p>
+          {homeVisitRequested ? (
+            <>
+              <p className="mt-3 text-center text-xs font-semibold text-slate-500">or send us a request and we will call you</p>
+              <Button
+                variant="outline"
+                className="mt-2 w-full"
+                onClick={sendCartRequest}
+                disabled={formBusy}
+              >
+                {isSubmitting ? "Sending..." : "Send Request to Lab"}
+              </Button>
+              <p className="mt-2 text-xs text-slate-600">
+                * Prices shown are indicative. Final pricing and test availability are confirmed by the lab team after request review, including sample requirements and legacy/repeat test mappings.
+              </p>
+            </>
+          ) : (
+            <p className="mt-2 text-xs text-slate-600">
+              * Prices shown are indicative. The final price is confirmed at checkout in the app, before you pay.
+            </p>
+          )}
           <div className="mt-2 flex flex-wrap items-stretch gap-2">
             <Button
               as={Link}
