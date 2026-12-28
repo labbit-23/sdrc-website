@@ -306,6 +306,9 @@ export async function POST(request) {
       persons: Number(body?.persons || 1),
       whatsapp: body?.whatsapp !== false,
       agree: body?.agree !== false,
+      utm_source: body?.utm_source,
+      utm_medium: body?.utm_medium,
+      utm_campaign: body?.utm_campaign,
       ...(body?.lab_id ? { lab_id: body.lab_id } : process.env.DEFAULT_LAB_ID ? { lab_id: process.env.DEFAULT_LAB_ID } : {})
     };
 

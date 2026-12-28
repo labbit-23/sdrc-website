@@ -5,7 +5,7 @@ import Link from "next/link";
 import { FaWhatsapp } from "react-icons/fa";
 import { siteConfig } from "@/data/siteConfig";
 import { CART_UPDATED_EVENT, readCartItems } from "@/lib/cart";
-import { trackEvent } from "@/lib/analytics";
+import { getCampaign, trackEvent } from "@/lib/analytics";
 import VisitDateTimeSelector from "@/components/booking/VisitDateTimeSelector";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -284,7 +284,8 @@ export default function QuickBookPage() {
           prescription_file_name: uploadedPrescription?.file_name || "",
           persons: Number(form.persons || 1),
           whatsapp: form.whatsapp,
-          agree: form.agree
+          agree: form.agree,
+          ...getCampaign()
         })
       });
       const data = await res.json().catch(() => ({}));

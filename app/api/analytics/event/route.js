@@ -42,6 +42,8 @@ export async function POST(req) {
       ip_hash: hashIp(readClientIp(req)),
       phone: String(body?.phone || "").replace(/\D/g, "").slice(0, 20) || null,
       utm_source: String(body?.utm_source || "").slice(0, 100) || null,
+      utm_medium: String(body?.utm_medium || "").slice(0, 100) || null,
+      utm_campaign: String(body?.utm_campaign || "").slice(0, 100) || null,
       gclid: String(body?.gclid || "").slice(0, 500) || null,
       fbclid: String(body?.fbclid || "").slice(0, 500) || null,
       payload: {

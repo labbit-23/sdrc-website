@@ -8,7 +8,7 @@ import { BsBuilding } from "react-icons/bs";
 import { siteConfig } from "@/data/siteConfig";
 import VisitDateTimeSelector from "@/components/booking/VisitDateTimeSelector";
 import { gaEvent } from "@/lib/ga";
-import { trackEvent } from "@/lib/analytics";
+import { getCampaign, trackEvent } from "@/lib/analytics";
 import { buildAppHandoffUrl } from "@/lib/appHandoff";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/form";
@@ -207,6 +207,7 @@ export default function CartRequestPanel({
       subtotal,
       collection_fee: null,
       total: subtotal,
+      ...getCampaign(),
       items: cartItems.map((item) => ({
         id: item.id,
         item_type: item.item_type,

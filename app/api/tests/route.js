@@ -657,7 +657,8 @@ async function postQuickbookingLead({
   source,
   homeVisitRequired,
   preferredDate,
-  preferredTimeslot
+  preferredTimeslot,
+  campaign
 }) {
   const flattenedItems = items
     .map((item) => `[${item.item_type === "package" ? "Package" : "Test"}] ${item.name}`)
@@ -731,6 +732,7 @@ async function postQuickbookingLead({
       agree: true,
       home_visit_required: Boolean(homeVisitRequired),
       request_payload_json: requestPayloadJson,
+      ...campaign,
       ...(process.env.DEFAULT_LAB_ID ? { lab_id: process.env.DEFAULT_LAB_ID } : {})
     };
 
@@ -830,7 +832,13 @@ export async function POST(request) {
         source,
         homeVisitRequired,
         preferredDate,
-        preferredTimeslot
+        preferredTimeslot,
+        // Hub validates these before saving them.
+        campaign: {
+          utm_source: body?.utm_source,
+          utm_medium: body?.utm_medium,
+          utm_campaign: body?.utm_campaign
+        }
       });
 
       return NextResponse.json({
