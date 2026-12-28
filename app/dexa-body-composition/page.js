@@ -136,7 +136,7 @@ const structuredData = [
         name: "How long does a DEXA scan take at SDRC?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The scan itself takes 15–20 minutes. No fasting is required. You should avoid calcium supplements for 24 hours before the scan. Results are typically available the same day."
+          text: "The scan itself takes 15–20 minutes. No fasting is required. For a bone density scan of the hip, spine or forearm, stop calcium supplements for at least 1 week before the scan. Results are typically available the same day."
         }
       },
       {
@@ -771,7 +771,7 @@ export default function DexaBodyCompositionPage() {
                   {[
                     ["Duration",     "15–20 minutes"],
                     ["Radiation",    "<1 μSv · equivalent to ~30 min background"],
-                    ["Preparation",  "No fasting · avoid calcium supplements 24 hr before"],
+                    ["Preparation",  "No fasting · hip, spine or forearm bone density scan: stop calcium supplements at least 1 week before"],
                     ["Report",       "5-page PDF · same day in most cases"],
                     ["Scanner",      "GE Lunar DPX-NT Densitometer · ID 152585"],
                     ["Location",     "101 Jade Arcade, Paradise, Secunderabad"],
