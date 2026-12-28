@@ -62,7 +62,7 @@ Two scan types are offered:
 2. Dedicated Spine + Hip DEXA — primary purpose is bone mineral density (BMD). Measures L1–L4 lumbar spine BMD and femoral neck BMD. Used for WHO osteoporosis classification (T-score, Z-score).
 
 DEXA is recommended for:
-- People on GLP-1 medications (semaglutide / Ozempic, Wegovy; tirzepatide / Mounjaro) to monitor fat vs. muscle loss and bone density changes
+- People on GLP-1 medications to monitor fat vs. muscle loss and bone density changes
 - Post-menopausal women for osteoporosis screening
 - Men over 50
 - Athletes tracking body composition

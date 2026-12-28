@@ -149,10 +149,10 @@ const structuredData = [
       },
       {
         "@type": "Question",
-        name: "Is DEXA recommended for people on Ozempic, Wegovy or Mounjaro (GLP-1 medications)?",
+        name: "Is DEXA recommended for people on GLP-1 medications?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. GLP-1 receptor agonists like semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro) can cause significant lean muscle and bone density loss alongside fat loss. DEXA is the only tool that precisely tracks these three components simultaneously. A baseline scan before starting and follow-up scans every 3–6 months is recommended."
+          text: "Yes. GLP-1 receptor agonists can cause significant lean muscle and bone density loss alongside fat loss. DEXA is the only tool that precisely tracks these three components simultaneously. A baseline scan before starting and follow-up scans every 3–6 months is recommended."
         }
       },
       {
@@ -382,7 +382,7 @@ export default function DexaBodyCompositionPage() {
         </Container>
       </Box>
 
-      {/* ════════════ GLP-1 / SEMAGLUTIDE SECTION ════════════ */}
+      {/* ════════════ GLP-1 SECTION ════════════ */}
       <Box style={{ background: "#0f172a", position: "relative", overflow: "hidden" }} py={{ base: 10, md: 16 }}>
         {/* subtle orb */}
         <Box style={{ position: "absolute", top: "50%", left: "60%", transform: "translate(-50%,-50%)", width: 600, height: 600, borderRadius: "50%", background: "radial-gradient(circle, rgba(242,105,57,0.08) 0%, transparent 70%)", pointerEvents: "none" }} />
@@ -392,14 +392,14 @@ export default function DexaBodyCompositionPage() {
               {/* left: context */}
               <Box>
                 <span className="chip chip-dark" style={{ background: "rgba(242,105,57,0.18)", color: "#fb923c", display: "inline-flex", marginBottom: 16 }}>
-                  On Ozempic, Mounjaro or any GLP-1?
+                  On a GLP-1 medicine?
                 </span>
                 <Heading color="white" fontWeight="900" fontSize={{ base: "2xl", md: "3xl" }} lineHeight="1.2" mt={2}>
                   DEXA is essential
                   <Box as="span" display="block" className="gradient-text-orange">for GLP-1 users</Box>
                 </Heading>
                 <Text mt={4} color="rgba(255,255,255,0.6)" fontSize={{ base: "sm", md: "md" }} lineHeight="1.8">
-                  GLP-1 receptor agonists — semaglutide (Ozempic, Wegovy), tirzepatide (Mounjaro) and others — drive
+                  GLP-1 receptor agonists drive
                   significant weight loss. But a scale shows only the total number. DEXA tells you what you&apos;re actually losing.
                 </Text>
                 <VStack mt={5} align="stretch" spacing={3}>
@@ -456,7 +456,7 @@ export default function DexaBodyCompositionPage() {
                     "Fat loss % vs lean mass loss % — target &gt;70% of loss from fat",
                     "ALMI (appendicular lean mass index) — flag if dropping below normal",
                     "Total body BMD and Z-score — catch accelerated bone loss early",
-                    "Android fat % — visceral fat responds well to GLP-1s; confirm it",
+                    "Android fat % — fat around the waist",
                   ].map(point => (
                     <HStack key={point} spacing={2} align="start" mb={1.5}>
                       <Box style={{ width: 5, height: 5, borderRadius: "50%", background: "#4dd9cb", marginTop: 6, flexShrink: 0 }} />
@@ -575,7 +575,7 @@ export default function DexaBodyCompositionPage() {
               </Text>
               <VStack align="stretch" spacing={2}>
                 {[
-                  { who: "GLP-1 / semaglutide users",       freq: "Total Body: every 6 months · Spine+Hip: annually" },
+                  { who: "GLP-1 users",       freq: "Total Body: every 6 months · Spine+Hip: annually" },
                   { who: "Post-menopausal women",            freq: "Spine+Hip: annually or every 2 years" },
                   { who: "Men over 50",                      freq: "Spine+Hip: every 2–3 years, annually if at risk" },
                   { who: "Long-term corticosteroid use",     freq: "Spine+Hip: baseline then every 12 months" },

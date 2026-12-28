@@ -1,6 +1,6 @@
 export const metadata = {
   title: "DEXA Body Composition Scan",
-  description: "DEXA scan (DXA) in Hyderabad and Secunderabad, Telangana. Measure body fat %, lean muscle mass and bone mineral density simultaneously in one 15-minute scan. GE Lunar DPX-NT at SDRC Diagnostics, Jade Arcade. Essential for GLP-1 / semaglutide users and osteoporosis screening.",
+  description: "DEXA scan (DXA) in Hyderabad and Secunderabad, Telangana. Measure body fat %, lean muscle mass and bone mineral density simultaneously in one 15-minute scan. GE Lunar DPX-NT at SDRC Diagnostics, Jade Arcade. Essential for GLP-1 users and osteoporosis screening.",
   alternates: { canonical: "/dexa-body-composition" },
   openGraph: {
     title: "DEXA Body Composition Scan | SDRC Diagnostics",
