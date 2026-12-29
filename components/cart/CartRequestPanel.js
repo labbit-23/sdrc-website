@@ -8,7 +8,7 @@ import { BsBuilding } from "react-icons/bs";
 import { siteConfig } from "@/data/siteConfig";
 import VisitDateTimeSelector from "@/components/booking/VisitDateTimeSelector";
 import { gaEvent } from "@/lib/ga";
-import { activeHomeOffer, homeOfferApplies, homeOfferText } from "@/lib/homeOffer";
+import { activeHomeOffer, homeOfferText } from "@/lib/homeOffer";
 import { getCampaign, trackEvent } from "@/lib/analytics";
 import { buildAppHandoffUrl } from "@/lib/appHandoff";
 import { Button } from "@/components/ui/button";
@@ -171,8 +171,7 @@ export default function CartRequestPanel({
   const estimated = chargeShown && homeCharge.basis !== "exact";
   // Free-collection offer (see lib/homeOffer.js): evaluated in the browser, switches itself off after its end date.
   const offerNow = activeHomeOffer();
-  const offerFree = homeVisitRequested && homeOfferApplies(pincode, subtotal);
-  const total = offerFree ? subtotal : chargeShown ? Number(subtotal || 0) + homeCharge.charge : subtotal;
+  const total = chargeShown ? Number(subtotal || 0) + homeCharge.charge : subtotal;
 
   async function sendCartRequest() {
     trackEvent("submit_request_click", { source, item_count: cartItems.length }, { pagePath: source, phone: patientPhone });
@@ -324,24 +323,22 @@ export default function CartRequestPanel({
             </div>
             {homeVisitRequested ? (
               <div className="mb-1 flex justify-between gap-3">
-                <p className="text-sm text-slate-600">Home collection charge{estimated && !offerFree ? " (estimated)" : ""}</p>
+                <p className="text-sm text-slate-600">Home collection charge{estimated ? " (estimated)" : ""}</p>
                 <p className="text-sm text-slate-600">
-                  {offerFree ? "Free (offer)" : chargeShown ? formatInr(homeCharge.charge) : HOME_CHARGE_ENABLED && chargeState === "loading" ? "Checking..." : "TBA"}
+                  {chargeShown ? formatInr(homeCharge.charge) : HOME_CHARGE_ENABLED && chargeState === "loading" ? "Checking..." : "TBA"}
                 </p>
               </div>
             ) : null}
             {homeVisitRequested && offerNow ? (
-              <p className={`mb-1 text-xs ${offerFree ? "font-semibold text-green-700" : "text-slate-500"}`}>
-                {offerFree ? "Your pincode and bill qualify for free home collection. " : ""}{homeOfferText(offerNow)}{!offerFree ? ` Eligible pincodes: ${offerNow.pincodes.join(", ")}.` : ""}
-              </p>
+              <p className="mb-1 text-xs text-slate-500">{homeOfferText(offerNow)}</p>
             ) : null}
-            {HOME_CHARGE_ENABLED && homeVisitRequested && chargeState === "failed" && !offerFree ? (
+            {HOME_CHARGE_ENABLED && homeVisitRequested && chargeState === "failed" ? (
               <p className="mb-1 text-xs text-slate-500">Home collection charge confirmed at booking.</p>
             ) : null}
             <div className="mt-2 flex justify-between gap-3">
               <p className="font-bold">Estimated Total</p>
               <p className="font-bold text-[var(--sdrc-teal-deep)]">
-                {offerFree ? formatInr(subtotal) : chargeShown ? formatInr(total) : homeVisitRequested ? `${formatInr(subtotal)} + TBA` : formatInr(subtotal)}
+                {chargeShown ? formatInr(total) : homeVisitRequested ? `${formatInr(subtotal)} + TBA` : formatInr(subtotal)}
               </p>
             </div>
             <div className="mt-3 flex items-stretch gap-2">
@@ -463,7 +460,7 @@ export default function CartRequestPanel({
           {isSubmitting ? <p className="mt-2 text-xs text-[var(--sdrc-teal-deep)]">Submitting request...</p> : null}
           <Button
             as={Link}
-            href={buildAppHandoffUrl(cartItems, { home: homeVisitRequested, pin: chargeShown ? homeCharge.pincode : offerFree ? pincode.trim() : undefined })}
+            href={buildAppHandoffUrl(cartItems, { home: homeVisitRequested, pin: chargeShown ? homeCharge.pincode : undefined })}
             className="mt-3 w-full"
             onClick={() => {
               trackEvent("app_checkout_click", { source, item_count: cartItems.length }, { pagePath: source });

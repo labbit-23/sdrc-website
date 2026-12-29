@@ -332,7 +332,7 @@ export default function QuickBookPage() {
           <p className="mt-3 text-base text-slate-700 md:text-lg">
             No test selection needed. Reserve a collection slot and our team will call to confirm.
           </p>
-          <HomeOfferNote showAreas className="mt-3 text-sm font-semibold text-[var(--sdrc-teal-deep)]" />
+          <HomeOfferNote className="mt-3 text-sm font-semibold text-[var(--sdrc-teal-deep)]" />
         </TwContainer>
       </section>
 

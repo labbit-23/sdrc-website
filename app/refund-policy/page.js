@@ -72,7 +72,7 @@ export default function RefundPolicyPage() {
       <TwContainer className="py-10">
         <div className="soft-card p-5 md:p-8">
           <div className="flex flex-col gap-6">
-            <HomeOfferNote showAreas prefix="Current offer: " className="rounded-lg border border-[#bfe7e2] bg-[var(--sdrc-teal-soft)] p-3 text-sm leading-7 text-slate-700" />
+            <HomeOfferNote prefix="Current offer: " className="rounded-lg border border-[#bfe7e2] bg-[var(--sdrc-teal-soft)] p-3 text-sm leading-7 text-slate-700" />
             {sections.map((section) => (
               <div key={section.title}>
                 <h2 className="text-lg font-semibold text-slate-800">{section.title}</h2>
