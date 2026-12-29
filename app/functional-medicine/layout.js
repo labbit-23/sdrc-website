@@ -5,13 +5,13 @@ const pageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Functional medicine: IV infusion | SDRC Diagnostics",
-  url: "https://sdrc.in/functional-medicine",
+  url: "https://www.sdrc.in/functional-medicine",
   description: fm.intro,
-  isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://sdrc.in" },
+  isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://www.sdrc.in" },
   about: {
     "@type": "MedicalBusiness",
     name: "SDRC Diagnostics",
-    url: "https://sdrc.in",
+    url: "https://www.sdrc.in",
     telephone: siteConfig.phoneSchema,
     address: {
       "@type": "PostalAddress",
@@ -32,7 +32,7 @@ export const metadata = {
   openGraph: {
     title: "Functional Medicine: IV Infusion | SDRC Diagnostics",
     description: "Doctor-designed infusion plans, reviewed by repeat testing. Enquire by WhatsApp or call.",
-    url: "https://sdrc.in/functional-medicine",
+    url: "https://www.sdrc.in/functional-medicine",
   },
 };
 

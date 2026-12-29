@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import healthPackagesData from "@/data/health-packages.json";
+import { fetchAppPackages, mergeFromApp } from "@/lib/catalogMerge.mjs";
 
 // labit-main's /api/health-packages is the maintained source (its own
 // lib/data/health-packages.json is kept in sync from THIS repo's data/
@@ -18,6 +19,16 @@ import healthPackagesData from "@/data/health-packages.json";
 const LABIT_MAIN_URL = (process.env.LABIT_MAIN_BASE_URL || "https://lab.sdrc.in") + "/api/health-packages";
 
 export async function GET() {
+  // 1. The app's catalogue is the source of facts; this repo's file supplies presentation (images, order, wording).
+  try {
+    const apps = await fetchAppPackages({ next: { revalidate: 600 } });
+    const { data, problems } = mergeFromApp(healthPackagesData, apps);
+    if (problems.length) console.error("[health-packages] app catalogue gaps:", problems.join("; "));
+    return NextResponse.json(data);
+  } catch (e) {
+    console.error("[health-packages] app catalogue unavailable, using the Hub copy:", e?.message);
+  }
+  // 2. Fallback: the Hub copy, then the bundled file.
   try {
     const res = await fetch(LABIT_MAIN_URL, { signal: AbortSignal.timeout(5000), cache: "no-store" });
     if (res.ok) {

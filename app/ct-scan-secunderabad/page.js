@@ -6,11 +6,14 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Chip, TwContainer } from "@/components/site/tw-layout";
 import { siteConfig } from "@/data/siteConfig";
-import { ctScans } from "@/data/ctScans";
+import { getCtScans } from "@/lib/ctFeed.mjs";
 
 const inr = (n) => `₹${n.toLocaleString("en-IN")}`;
 
-export default function CtScanSecunderabadPage() {
+export const revalidate = 600;
+
+export default async function CtScanSecunderabadPage() {
+  const ctScans = await getCtScans();
   return (
     <>
       <section className="brochure-bg relative overflow-hidden py-10 md:py-14">
@@ -43,6 +46,7 @@ export default function CtScanSecunderabadPage() {
             <Card key={s.name} accent="teal" className="p-4">
               <h3 className="text-sm font-bold text-slate-800">{s.name}</h3>
               <p className="mt-2 text-lg font-bold text-[var(--sdrc-teal-deep)]">{inr(s.price)}</p>
+              {s.prep.map((t) => <p key={t} className="mt-2 text-xs text-slate-500">{t}</p>)}
             </Card>
           ))}
         </div>

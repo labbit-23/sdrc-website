@@ -8,13 +8,13 @@ const pageSchema = [
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     name: "IV Wellness and Vitamin Therapy in Secunderabad | SDRC Diagnostics",
-    url: "https://sdrc.in/iv-wellness-therapy-secunderabad",
+    url: "https://www.sdrc.in/iv-wellness-therapy-secunderabad",
     description: "Doctor-led IV wellness and vitamin therapy at SDRC Diagnostics, Paradise, Secunderabad. Starts with a health panel and doctor review. Enquiry only.",
-    isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://sdrc.in" },
+    isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://www.sdrc.in" },
     about: {
       "@type": "MedicalBusiness",
       name: "SDRC Diagnostics",
-      url: "https://sdrc.in",
+      url: "https://www.sdrc.in",
       telephone: siteConfig.phoneSchema,
       address: {
         "@type": "PostalAddress",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "IV Wellness & Vitamin Therapy in Secunderabad | SDRC Diagnostics",
     description: "Doctor-led IV therapy plans after a health panel and review. Enquire by WhatsApp or call.",
-    url: "https://sdrc.in/iv-wellness-therapy-secunderabad",
+    url: "https://www.sdrc.in/iv-wellness-therapy-secunderabad",
   },
 };
 

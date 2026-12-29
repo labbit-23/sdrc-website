@@ -103,7 +103,7 @@ const structuredData = [
         name: "How do I book a home sample collection at SDRC?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "You can book a home visit through our website at sdrc.in/home-visit by selecting a convenient date and time slot, or contact us via WhatsApp at +91-40-6600-4200. A trained phlebotomist will visit your address for sample collection."
+          text: "You can book a home visit through our website at www.sdrc.in/home-visit by selecting a convenient date and time slot, or contact us via WhatsApp at +91-40-6600-4200. A trained phlebotomist will visit your address for sample collection."
         }
       },
       {
@@ -143,7 +143,7 @@ const structuredData = [
         name: "Can I upload a prescription during home visit booking?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. During the booking process at sdrc.in/home-visit, you can upload a doctor's prescription. This ensures the correct tests are collected and helps our team prepare in advance."
+          text: "Yes. During the booking process at www.sdrc.in/home-visit, you can upload a doctor's prescription. This ensures the correct tests are collected and helps our team prepare in advance."
         }
       }
     ]

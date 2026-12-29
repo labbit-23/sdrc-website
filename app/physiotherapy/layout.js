@@ -2,7 +2,7 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
   name: "SDRC Diagnostics — Physiotherapy (Recure)",
-  url: "https://sdrc.in/physiotherapy",
+  url: "https://www.sdrc.in/physiotherapy",
   description: "Professional physiotherapy and rehabilitation services at SDRC Diagnostics in partnership with Recure. Orthopaedic, neurological, sports injury, post-surgical, geriatric and women's health rehab in Secunderabad and Hyderabad.",
   medicalSpecialty: "PhysicalTherapy",
   telephone: "+91-99634-32132",
@@ -19,7 +19,7 @@ const serviceSchema = {
     { "@type": "City", name: "Hyderabad" },
     { "@type": "State", name: "Telangana" }
   ],
-  parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://sdrc.in" }
+  parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://www.sdrc.in" }
 };
 
 export const metadata = {
@@ -29,7 +29,7 @@ export const metadata = {
   openGraph: {
     title: "Physiotherapy in Secunderabad | SDRC × Recure",
     description: "Evidence-based physiotherapy at SDRC Diagnostics, Secunderabad and Hyderabad — in collaboration with Recure. Orthopaedic, neuro, sports, post-surgical and geriatric rehab.",
-    url: "https://sdrc.in/physiotherapy",
+    url: "https://www.sdrc.in/physiotherapy",
   },
 };
 
