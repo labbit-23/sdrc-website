@@ -145,7 +145,7 @@ export default function SiteFooter() {
                 <Image src="/assets/favicon-32x32.png" alt="" width={28} height={28} style={{ borderRadius: 6 }} />
                 <span className="flex flex-col items-start">
                   <span className="text-[10px] leading-none text-slate-400">Try our web app</span>
-                  <span className="text-sm font-bold leading-snug text-white">SDRC Health App</span>
+                  <span className="text-sm font-bold leading-snug text-white">Patient Login (SDRC Health)</span>
                 </span>
               </Link>
               <span className="absolute -right-1.5 -top-2 rounded-full bg-[#22c55e] px-2 py-px text-[9px] font-black tracking-[.05em] text-[#0f172a]">

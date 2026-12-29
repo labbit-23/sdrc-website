@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { FiChevronDown, FiDownload, FiShoppingCart } from "react-icons/fi";
+import { FiChevronDown, FiShoppingCart, FiUser } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { Button } from "@/components/ui/button";
 import { TwContainer } from "@/components/site/tw-layout";
@@ -172,10 +172,10 @@ export default function SiteHeader() {
                 href={siteConfig.patientAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Open the SDRC Health web app"
-                title="Open the SDRC Health web app"
+                aria-label="Patient login"
+                title="Sign in to see your reports, bookings and bills"
               >
-                <FiDownload />
+                <FiUser />
               </IconPill>
               <NewBadge />
             </div>
@@ -203,9 +203,9 @@ export default function SiteHeader() {
                 size="sm"
                 variant="outline"
                 className="px-3"
-                title="Open the SDRC Health web app"
+                title="Sign in to see your reports, bookings and bills"
               >
-                SDRC Health App
+                Patient Login
               </Button>
               <NewBadge />
             </div>
@@ -316,10 +316,10 @@ export default function SiteHeader() {
                     rel="noopener noreferrer"
                     variant="outline"
                     size="sm"
-                    title="Open the SDRC Health web app"
-                    leftIcon={<FiDownload />}
+                    title="Sign in to see your reports, bookings and bills"
+                    leftIcon={<FiUser />}
                   >
-                    SDRC Health App
+                    Patient Login
                   </Button>
                   <NewBadge />
                 </div>
