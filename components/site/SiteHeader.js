@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { FiDownload, FiShoppingCart } from "react-icons/fi";
+import { FiChevronDown, FiShoppingCart, FiUser } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { Button } from "@/components/ui/button";
 import { TwContainer } from "@/components/site/tw-layout";
@@ -43,7 +43,10 @@ export default function SiteHeader() {
   const [cartCount, setCartCount] = useState(0);
 
   const items = useMemo(
-    () => navItems.filter((item) => item.flag == null || siteConfig[item.flag]),
+    () =>
+      navItems
+        .filter((item) => item.flag == null || siteConfig[item.flag])
+        .map((item) => (item.children ? { ...item, children: item.children.filter((c) => c.flag == null || siteConfig[c.flag]) } : item)),
     []
   );
 
@@ -113,20 +116,41 @@ export default function SiteHeader() {
 
           <nav className="hidden flex-1 items-center justify-center gap-1 text-sm text-slate-700 xl:flex">
             {items.map((item) => {
-              const active = pathname === item.href;
+              const active = pathname === item.href || (item.children || []).some((c) => c.href === pathname);
+              const cls = cn(
+                "inline-flex items-center gap-1 whitespace-nowrap border-b-2 px-2.5 py-2 font-medium transition",
+                active
+                  ? "border-[var(--sdrc-teal)] font-bold text-[var(--sdrc-teal-deep)]"
+                  : "border-transparent text-slate-700 hover:text-[var(--sdrc-teal-deep)]"
+              );
+              if (!item.children?.length) {
+                return (
+                  <Link key={item.href} href={item.href} className={cls}>
+                    {item.label}
+                  </Link>
+                );
+              }
               return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={cn(
-                    "whitespace-nowrap border-b-2 px-2.5 py-2 font-medium transition",
-                    active
-                      ? "border-[var(--sdrc-teal)] font-bold text-[var(--sdrc-teal-deep)]"
-                      : "border-transparent text-slate-700 hover:text-[var(--sdrc-teal-deep)]"
-                  )}
-                >
-                  {item.label}
-                </Link>
+                <div key={item.href} className="group relative">
+                  <Link href={item.href} className={cls} aria-haspopup="menu">
+                    {item.label}
+                    <FiChevronDown className="size-3.5 opacity-70" aria-hidden="true" />
+                  </Link>
+                  <div className="invisible absolute left-0 top-full z-50 min-w-[230px] rounded-xl border border-slate-200 bg-white p-1.5 opacity-0 shadow-[0_12px_30px_rgba(15,23,42,.12)] transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                    {item.children.map((c) => (
+                      <Link
+                        key={c.href + c.label}
+                        href={c.href}
+                        className={cn(
+                          "block rounded-lg px-3 py-2 text-sm hover:bg-[var(--sdrc-teal-soft)] hover:text-[var(--sdrc-teal-deep)]",
+                          pathname === c.href ? "font-bold text-[var(--sdrc-teal-deep)]" : "text-slate-700"
+                        )}
+                      >
+                        {c.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
               );
             })}
           </nav>
@@ -148,10 +172,10 @@ export default function SiteHeader() {
                 href={siteConfig.patientAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Open the SDRC Health web app"
-                title="Open the SDRC Health web app"
+                aria-label="Patient login"
+                title="Sign in to see your reports, bookings and bills"
               >
-                <FiDownload />
+                <FiUser />
               </IconPill>
               <NewBadge />
             </div>
@@ -179,9 +203,9 @@ export default function SiteHeader() {
                 size="sm"
                 variant="outline"
                 className="px-3"
-                title="Open the SDRC Health web app"
+                title="Sign in to see your reports, bookings and bills"
               >
-                SDRC Health App
+                Patient Login
               </Button>
               <NewBadge />
             </div>
@@ -215,18 +239,38 @@ export default function SiteHeader() {
         {mobileOpen ? (
           <div className="border-t border-slate-100 bg-white xl:hidden">
             <TwContainer className="flex flex-col py-2">
-              {items.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={cn(
-                    "rounded-lg px-2 py-3 font-medium",
-                    pathname === item.href ? "font-bold text-[var(--sdrc-teal-deep)]" : "text-slate-700"
-                  )}
-                >
-                  {item.label}
-                </Link>
-              ))}
+              {items.map((item) =>
+                item.children?.length ? (
+                  <details key={item.href} className="group">
+                    <summary className="flex cursor-pointer list-none items-center justify-between rounded-lg px-2 py-3 font-medium text-slate-700">
+                      {item.label}
+                      <FiChevronDown className="size-4 transition group-open:rotate-180" aria-hidden="true" />
+                    </summary>
+                    <div className="mb-1 ml-3 flex flex-col border-l border-slate-200 pl-2">
+                      {item.children.map((c) => (
+                        <Link
+                          key={c.href + c.label}
+                          href={c.href}
+                          className={cn("rounded-lg px-2 py-2.5 text-sm", pathname === c.href ? "font-bold text-[var(--sdrc-teal-deep)]" : "text-slate-700")}
+                        >
+                          {c.label}
+                        </Link>
+                      ))}
+                    </div>
+                  </details>
+                ) : (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className={cn(
+                      "rounded-lg px-2 py-3 font-medium",
+                      pathname === item.href ? "font-bold text-[var(--sdrc-teal-deep)]" : "text-slate-700"
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                )
+              )}
               <div className="flex flex-wrap items-center gap-2 px-2 py-2">
                 <div className="relative">
                   <IconPill href="/cart" aria-label="Cart">
@@ -272,10 +316,10 @@ export default function SiteHeader() {
                     rel="noopener noreferrer"
                     variant="outline"
                     size="sm"
-                    title="Open the SDRC Health web app"
-                    leftIcon={<FiDownload />}
+                    title="Sign in to see your reports, bookings and bills"
+                    leftIcon={<FiUser />}
                   >
-                    SDRC Health App
+                    Patient Login
                   </Button>
                   <NewBadge />
                 </div>

@@ -50,10 +50,29 @@ export const siteConfig = {
 
 export const navItems = [
   { href: "/", label: "Home" },
-  { href: "/services", label: "Services" },
+  {
+    href: "/services",
+    label: "Services",
+    children: [
+      { href: "/services", label: "All services" },
+      { href: "/tests", label: "Book a test" },
+      { href: "/home-visit", label: "Home sample collection" },
+      { href: "/ct-scan-secunderabad", label: "CT scan" },
+      { href: "/dexa-body-composition", label: "DEXA body composition" },
+      { href: "/physiotherapy", label: "Physiotherapy", flag: "physiotherapyEnabled" },
+      { href: "/functional-medicine", label: "Functional medicine", flag: "functionalMedicineEnabled" },
+      { href: "/iv-wellness-therapy-secunderabad", label: "IV wellness therapy", flag: "functionalMedicineEnabled" }
+    ]
+  },
   { href: "/packages", label: "Packages" },
-  { href: "/about", label: "About" },
-  { href: "/accreditation", label: "Accreditation" },
-  { href: "/physiotherapy", label: "Physiotherapy", flag: "physiotherapyEnabled" },
+  {
+    href: "/about",
+    label: "About",
+    children: [
+      { href: "/about", label: "About SDRC" },
+      { href: "/accreditation", label: "Accreditation" },
+      { href: "/feedbacks", label: "Feedback" }
+    ]
+  },
   { href: "/contact", label: "Contact" }
 ];

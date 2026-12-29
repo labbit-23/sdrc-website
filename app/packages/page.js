@@ -44,7 +44,7 @@ const structuredData = [
         name: "How much do health packages cost?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Package prices vary by scope and variant. Base packages start from ₹2,000–5,000 for screening, while comprehensive wellness checks range from ₹10,000–25,000+. Exact pricing is shown on each package card. Book online or contact us for corporate/family discounts."
+          text: "Package prices vary by scope and variant. Our Master Health Checkup starts at ₹3,599 (77 parameters) and packages range from ₹699 for the Diabetic Monitor to ₹8,499 for Women's Comprehensive. Exact pricing is shown on each package card, and the final price is confirmed at booking."
         }
       },
       {
@@ -79,11 +79,14 @@ export default function PackagesPage() {
             <div className="rise-in">
               <Chip tone="orange" className="mb-4">Health check packages</Chip>
               <h1 className="hero-title mt-2 text-slate-800">
-                Master Health Check
-                <span className="hero-subline text-[var(--sdrc-orange)]">Packages</span>
+                Full Body Health Checkup in Secunderabad
+                <span className="hero-subline text-[var(--sdrc-orange)]">Master Health Check Packages</span>
               </h1>
               <p className="mt-4 text-lg leading-relaxed text-slate-700">
-                From quick screening panels to in-depth cardiac, diabetic, women’s and lifestyle wellness plans — all under one roof.
+                Our Master Health Checkup starts at ₹3,599 and covers 77 parameters, with home sample collection available. Choose from quick screening panels to in-depth cardiac, diabetic, women’s and lifestyle wellness plans — all at SDRC, Jade Arcade, Paradise, Secunderabad.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                Open Monday to Saturday 7:00 AM to 9:00 PM, Sundays and public holidays 7:00 AM to 2:00 PM, at 101 Jade Arcade, MG Road, Paradise (next to Dadus). NABL accreditation covers laboratory tests in scope (certificate MC-7820). Prices are indicative; the final price is confirmed at booking.
               </p>
               <p className="mt-3 hidden text-sm leading-relaxed text-slate-600 md:block">
                 Select <span className="font-bold">“Compare”</span> on two or more variants to see them side-by-side,
