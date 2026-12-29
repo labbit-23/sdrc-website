@@ -33,5 +33,24 @@
       "Women's Comprehensive (Bone Density)",
       "Women's Comprehensive (Mammogram)"
     ]
+  },
+  "holdSiteValues": {
+    "_note": "Site values kept ON PURPOSE while the Hub lags (the Hub was seeded from this file on 20 Sep). Remove an entry once the Hub matches; the sync script warns when it does. Direction (update the Hub or the site) is Pavan's call, ideally checked against Core's package definition.",
+    "Fitness & Body Composition (Male)": {
+      "parameters": 35
+    },
+    "Fitness & Body Composition (Female)": {
+      "parameters": 35
+    },
+    "Diabetic Monitor": {
+      "parameters": 5,
+      "tests": [
+        "Fasting Blood Sugar",
+        "Post Prandial Blood Sugar",
+        "HbA1c",
+        "eAG (Estimated Average Glucose)",
+        "Creatinine"
+      ]
+    }
   }
 }

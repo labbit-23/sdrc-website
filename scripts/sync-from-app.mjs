@@ -18,7 +18,8 @@ let apps;
 try { apps = await fetchAppPackages({ cache: "no-store" }); }
 catch (e) { console.warn(`[catalogue-sync] app unreachable (${e.message}); keeping the committed data`); process.exit(0); }
 
-const { data, problems } = mergeFromApp(base, apps);
+const { data, problems, notes } = mergeFromApp(base, apps);
+for (const n of notes) console.log("[catalogue-sync] hold: " + n);
 if (problems.length) { console.error("[catalogue-sync] FAILED:\n  " + problems.join("\n  ")); process.exit(1); }
 
 const flat = (d) => new Map(d.packages.flatMap((g) => g.variants.map((v) => [v.name, v])));
