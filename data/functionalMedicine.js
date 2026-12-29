@@ -56,7 +56,7 @@ export const functionalMedicine = {
 export function ivFaq(phoneDisplay) {
   const f = functionalMedicine;
   return [
-    ["Who decides whether I can have IV therapy?", "A doctor. IV therapy is given only after a doctor's assessment, and the doctor designs the plan from your history and your test results."],
+    ["Who decides whether I can have IV therapy?", "Our Functional Medicine Consultant. IV therapy is given only after a doctor's assessment, and the doctor designs the plan from your history and your test results."],
     ["What should I do first?", f.precursor.text],
     ["What does it cost?", `IV therapy starts at \u20b9${f.startsAt.toLocaleString("en-IN")}. The final price depends on your plan and is confirmed after the doctor's assessment.`],
     ["Is IV therapy a treatment for any disease?", "No. It is not a substitute for medical treatment, may not be suitable for everyone, and results vary. It is not a cure."],

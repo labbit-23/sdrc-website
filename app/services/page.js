@@ -18,7 +18,9 @@ const sections = [
     items: [
       {
         title: "Ultra-Fast Multi-Slice CT",
-        desc: "CT scan in Secunderabad and Hyderabad — cross-sectional imaging for head, chest, abdomen and more with low-dose protocols."
+        desc: "CT scan in Secunderabad and Hyderabad — cross-sectional imaging for head, chest, abdomen and more with low-dose protocols.",
+        page_url: "/ct-scan-secunderabad",
+        page_label: "CT scan prices and booking"
       },
       {
         title: "Digital X-Ray",
@@ -359,6 +361,15 @@ export default function ServicesPage() {
                           ))}
                         </VStack>
                       ) : null}
+                      {item.page_url ? (
+                        <Box mt={3}>
+                          <Link href={item.page_url}>
+                            <Text fontSize="xs" fontWeight="700" color="teal.700" className="hover:text-[var(--sdrc-orange)]" textDecoration="underline">
+                              {item.page_label || "Learn more"}
+                            </Text>
+                          </Link>
+                        </Box>
+                      ) : null}
                       {item.sample_report_url ? (
                         <Box mt={3}>
                           <Link href={item.sample_report_url}>
@@ -387,6 +398,9 @@ export default function ServicesPage() {
             <Box mt={3}>
               <Link href="/functional-medicine">
                 <Text fontSize="xs" fontWeight="700" color="teal.700" textDecoration="underline">See how it works</Text>
+              </Link>
+              <Link href="/iv-wellness-therapy-secunderabad">
+                <Text fontSize="xs" fontWeight="700" color="teal.700" textDecoration="underline" mt={1}>IV wellness and vitamin therapy in Secunderabad</Text>
               </Link>
             </Box>
           </Box>

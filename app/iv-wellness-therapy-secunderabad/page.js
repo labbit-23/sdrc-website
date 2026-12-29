@@ -20,6 +20,7 @@ export default function IvWellnessPage() {
             <span className="hero-subline text-[var(--sdrc-orange)]">Doctor-led, at SDRC Paradise</span>
           </h1>
           <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">{fm.intro}</p>
+          <p className="mt-3 text-sm text-slate-600">Your plan is assessed and overseen by our Functional Medicine Consultant.</p>
           <p className="mt-3 text-base font-semibold text-slate-800">IV therapy starts at ₹{fm.startsAt.toLocaleString("en-IN")}. The final price depends on your plan and is confirmed after the doctor&apos;s assessment.</p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Button as={Link} href={wa} target="_blank" rel="noopener noreferrer" leftIcon={<FaWhatsapp />}>Ask on WhatsApp</Button>
