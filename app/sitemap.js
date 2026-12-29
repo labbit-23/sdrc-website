@@ -10,6 +10,7 @@ const routes = [
   { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
   { path: "/accreditation", priority: 0.7, changeFrequency: "monthly" },
   { path: "/functional-medicine", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/iv-wellness-therapy-secunderabad", priority: 0.7, changeFrequency: "monthly" },
   { path: "/physiotherapy", priority: 0.7, changeFrequency: "weekly" },
   { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" },
   { path: "/tnc", priority: 0.4, changeFrequency: "yearly" },

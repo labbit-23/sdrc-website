@@ -36,6 +36,15 @@ export default function FunctionalMedicinePage() {
           ))}
         </ol>
 
+        <Card accent="orange" className="mt-10 p-5">
+          <h2 className="text-lg font-bold text-slate-800">Start with the Advanced Preventive Health Panel</h2>
+          <p className="mt-2 text-sm leading-6 text-slate-700">{fm.precursor.text}</p>
+          <div className="mt-3 flex flex-wrap gap-3">
+            <Button as={Link} href="/packages" size="sm">See the {fm.precursor.packageName}</Button>
+            <Button as={Link} href="/iv-wellness-therapy-secunderabad" size="sm" variant="outline">IV wellness therapy in Secunderabad</Button>
+          </div>
+        </Card>
+
         <h2 className="mt-10 text-xl font-bold text-slate-800">Choose your goal</h2>
         <div className="mt-4 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {fm.goals.map((g) => (
