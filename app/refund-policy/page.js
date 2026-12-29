@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { TwContainer } from "@/components/site/tw-layout";
+import HomeOfferNote from "@/components/site/HomeOfferNote";
 import { siteConfig } from "@/data/siteConfig";
 
 export const metadata = {
@@ -48,7 +49,7 @@ const sections = [
     title: "Pricing and payment",
     points: [
       "All prices are in Indian Rupees (INR) and include applicable taxes unless stated otherwise.",
-      "Home sample collection charges are always additional to the test or package price: Rs 200 minimum, up to Rs 400 depending on the distance. The exact charge is shown before you pay.",
+      "Home sample collection charges are always additional to the test or package price: Rs 200 minimum, up to Rs 400 depending on the distance, unless a current offer applies. The exact charge is shown before you pay.",
       "Online payments are processed by Cashfree Payments. SDRC does not store your card or bank details.",
     ],
   },
@@ -71,6 +72,7 @@ export default function RefundPolicyPage() {
       <TwContainer className="py-10">
         <div className="soft-card p-5 md:p-8">
           <div className="flex flex-col gap-6">
+            <HomeOfferNote showAreas prefix="Current offer: " className="rounded-lg border border-[#bfe7e2] bg-[var(--sdrc-teal-soft)] p-3 text-sm leading-7 text-slate-700" />
             {sections.map((section) => (
               <div key={section.title}>
                 <h2 className="text-lg font-semibold text-slate-800">{section.title}</h2>

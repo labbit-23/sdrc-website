@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/form";
 import { TwContainer } from "@/components/site/tw-layout";
+import HomeOfferNote from "@/components/site/HomeOfferNote";
 
 function formatDateIso(dateObj) {
   const y = dateObj.getFullYear();
@@ -331,6 +332,7 @@ export default function QuickBookPage() {
           <p className="mt-3 text-base text-slate-700 md:text-lg">
             No test selection needed. Reserve a collection slot and our team will call to confirm.
           </p>
+          <HomeOfferNote showAreas className="mt-3 text-sm font-semibold text-[var(--sdrc-teal-deep)]" />
         </TwContainer>
       </section>
 
