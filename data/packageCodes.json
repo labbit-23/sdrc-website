@@ -1,0 +1,37 @@
+{
+  "_note": "Website variant name -> app/Hub package code (providerPackageCode). Join key for lib/catalogMerge.mjs. 'Women's Comprehensive' is two packages in the Hub.",
+  "codes": {
+    "Executive Home": "35c299df-9f5f-4418-91c5-7e7850423a12",
+    "Executive Total": "4272cb00-23b7-41e9-8c3d-adfa002d7e92",
+    "Executive Plus": "df04998a-188b-4f7a-b3f3-1fd3ed3fae6c",
+    "Master Home": "b2823256-688f-43b8-af28-2b3cab6aaad1",
+    "Master Total": "ca3a278a-c060-4026-8115-044b6ece96bd",
+    "Specialised Male": "0a41a516-e356-41f9-b7a4-81f3183a0699",
+    "Specialised Female": "58c40a65-2303-460a-a44f-30100801d769",
+    "Stress Profile": "68b08112-096b-4904-beca-67bad86d35b6",
+    "Fitness (Male)": "96d32f29-34a2-4b20-abce-ed89d517533e",
+    "Fitness (Female)": "b058bed5-5458-432f-bf22-a16d7aeb128f",
+    "Fitness & Body Composition (Male)": "19b18523-8e68-4932-8202-fe2de3dde07e",
+    "Fitness & Body Composition (Female)": "8c4f943b-7a73-4280-a79c-c37b3b520655",
+    "Hair Fall Basic": "f6702fe7-9f78-4c48-b730-6a7c4ee6ed29",
+    "Hair Fall Advanced": "5afd5aab-19ea-4040-ac41-3c2657cc91b6",
+    "Diabetic Basic": "dd396cdd-4514-4c38-a11f-66071dd3e035",
+    "Diabetic Advanced": "36bdcdf4-fac5-4539-a86f-c18d1ddecd69",
+    "Diabetic Monitor": "0600d187-a1d8-49cb-aa93-2667354c93a6",
+    "Cardiac Basic": "a3e3bf57-b07a-4aa6-876e-736010e4a4a4",
+    "Cardiac Comprehensive": "d23b9437-07a5-4c0f-89f0-b3da045c170a",
+    "Women's Basic": "f6e3f2ac-a559-4041-ae5c-e32b35c67b8b",
+    "Women's Comprehensive (Bone Density)": "8f20e443-ca3e-47bc-ab8b-348f2bad6489",
+    "Women's Comprehensive (Mammogram)": "62ee3c2c-3593-4269-986e-bdb1c9121807",
+    "Advanced Preventive Male": "50f7f203-fefe-49dc-940a-85bfb28a9578",
+    "Advanced Preventive Female": "c3f11fdf-09d2-4e0f-b1e9-38642486208f",
+    "STD Basic": "cfd32153-f52c-4845-bc04-0ec7b9914f3a",
+    "STD Advanced": "c1d7250a-4b32-448f-9b5f-0298c32ad6c2"
+  },
+  "splitFrom": {
+    "Women's Comprehensive": [
+      "Women's Comprehensive (Bone Density)",
+      "Women's Comprehensive (Mammogram)"
+    ]
+  }
+}
