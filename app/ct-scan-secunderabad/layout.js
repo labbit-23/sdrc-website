@@ -6,7 +6,7 @@ const pageSchema = {
   "@type": "MedicalWebPage",
   name: "CT Scan in Secunderabad | SDRC Diagnostics",
   url: "https://sdrc.in/ct-scan-secunderabad",
-  description: "CT scan at SDRC Diagnostics, Jade Arcade, Paradise, Secunderabad: brain, sinuses, facial bone, chest (HRCT) and abdomen, with and without contrast.",
+  description: "CT scan at SDRC Diagnostics, Jade Arcade, Paradise, Secunderabad: brain, sinuses, chest (HRCT) and abdomen, with and without contrast.",
   isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://sdrc.in" },
   about: {
     "@type": "MedicalBusiness",
@@ -36,7 +36,7 @@ const pageSchema = {
 export const metadata = {
   title: "CT Scan in Secunderabad | SDRC Paradise",
   description:
-    "CT scan in Secunderabad at SDRC Diagnostics, Jade Arcade, Paradise: brain, sinuses, facial bone, chest (HRCT) and abdomen, with and without contrast. Prices listed. Book online.",
+    "CT scan in Secunderabad at SDRC Diagnostics, Jade Arcade, Paradise: brain, sinuses, chest (HRCT) and abdomen, with and without contrast. Prices listed. Book online.",
   alternates: { canonical: "/ct-scan-secunderabad" },
   openGraph: {
     title: "CT Scan in Secunderabad | SDRC Diagnostics",
