@@ -68,7 +68,9 @@ export default function SiteFooter() {
             <FooterLink href="/">Home</FooterLink>
             <FooterLink href="/services">Services</FooterLink>
             <FooterLink href="/packages">Health Packages</FooterLink>
+            <FooterLink href="/ct-scan-secunderabad">CT Scan in Secunderabad</FooterLink>
             {siteConfig.functionalMedicineEnabled ? <FooterLink href="/functional-medicine">IV Infusion enquiry</FooterLink> : null}
+            {siteConfig.functionalMedicineEnabled ? <FooterLink href="/iv-wellness-therapy-secunderabad">IV Wellness Therapy</FooterLink> : null}
             <FooterLink href="/about">About SDRC</FooterLink>
             <FooterLink href="/contact">Contact</FooterLink>
             <FooterLink href={siteConfig.feedbackUrl}>Feedback form</FooterLink>

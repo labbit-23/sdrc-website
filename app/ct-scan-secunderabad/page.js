@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FaWhatsapp } from "react-icons/fa";
 import { FiPhone } from "react-icons/fi";
 import { Button } from "@/components/ui/button";
@@ -13,7 +14,8 @@ export default function CtScanSecunderabadPage() {
   return (
     <>
       <section className="brochure-bg py-10 md:py-14">
-        <TwContainer>
+        <TwContainer className="grid items-center gap-8 lg:grid-cols-[1.1fr_.9fr]">
+          <div>
           <Chip tone="orange">Imaging</Chip>
           <h1 className="hero-title mt-3 text-slate-800">
             CT Scan in Secunderabad
@@ -27,6 +29,18 @@ export default function CtScanSecunderabadPage() {
             <Button as={Link} href={"https://wa.me/" + siteConfig.internalNotifyNumber} target="_blank" rel="noopener noreferrer" variant="outline" leftIcon={<FaWhatsapp />}>Ask on WhatsApp</Button>
             <Button as={Link} href={"tel:" + siteConfig.phoneTel} variant="outline" leftIcon={<FiPhone />}>Call {siteConfig.phoneDisplay}</Button>
           </div>
+          </div>
+          <figure>
+            <Image
+              src="/assets/ct-brain-example.webp"
+              alt="Example brain CT slices from base of skull to top"
+              width={1600}
+              height={1141}
+              priority
+              className="h-auto w-full rounded-2xl border border-slate-200"
+            />
+            <figcaption className="mt-2 text-xs text-slate-500">Example brain CT images (public domain, Wikimedia Commons). Not an SDRC patient scan.</figcaption>
+          </figure>
         </TwContainer>
       </section>
 
