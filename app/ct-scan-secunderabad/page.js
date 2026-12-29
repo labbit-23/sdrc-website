@@ -13,8 +13,11 @@ const inr = (n) => `₹${n.toLocaleString("en-IN")}`;
 export default function CtScanSecunderabadPage() {
   return (
     <>
-      <section className="brochure-bg py-10 md:py-14">
-        <TwContainer className="grid items-center gap-8 lg:grid-cols-[1.1fr_.9fr]">
+      <section className="brochure-bg relative overflow-hidden py-10 md:py-14">
+        {/* Decorative, washed-out example CT slices (public domain, no patient or hospital details in the image). */}
+        <Image src="/assets/ct-brain-example.webp" alt="" aria-hidden="true" fill priority sizes="100vw" className="pointer-events-none object-cover opacity-[0.09] grayscale" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/30" />
+        <TwContainer className="relative">
           <div>
           <Chip tone="orange">Imaging</Chip>
           <h1 className="hero-title mt-3 text-slate-800">
@@ -30,17 +33,6 @@ export default function CtScanSecunderabadPage() {
             <Button as={Link} href={"tel:" + siteConfig.phoneTel} variant="outline" leftIcon={<FiPhone />}>Call {siteConfig.phoneDisplay}</Button>
           </div>
           </div>
-          <figure>
-            <Image
-              src="/assets/ct-brain-example.webp"
-              alt="Example brain CT slices from base of skull to top"
-              width={1600}
-              height={1141}
-              priority
-              className="h-auto w-full rounded-2xl border border-slate-200"
-            />
-            <figcaption className="mt-2 text-xs text-slate-500">Example brain CT images (public domain, Wikimedia Commons). Not an SDRC patient scan.</figcaption>
-          </figure>
         </TwContainer>
       </section>
 
