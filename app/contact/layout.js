@@ -14,7 +14,7 @@ const branchSchemas = [
       postalCode: "500003",
       addressCountry: "IN"
     },
-    parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://sdrc.in" }
+    parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://www.sdrc.in" }
   },
   {
     "@context": "https://schema.org",
@@ -30,7 +30,7 @@ const branchSchemas = [
       postalCode: "500026",
       addressCountry: "IN"
     },
-    parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://sdrc.in" }
+    parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://www.sdrc.in" }
   },
   {
     "@context": "https://schema.org",
@@ -46,7 +46,7 @@ const branchSchemas = [
       postalCode: "500087",
       addressCountry: "IN"
     },
-    parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://sdrc.in" }
+    parentOrganization: { "@type": "MedicalBusiness", name: "SDRC Diagnostics", url: "https://www.sdrc.in" }
   }
 ];
 
@@ -57,7 +57,7 @@ export const metadata = {
   openGraph: {
     title: "Contact SDRC Diagnostics | Secunderabad",
     description: "Main centre at Jade Arcade, Paradise, Secunderabad, Hyderabad. Collection centres across Secunderabad. Call or WhatsApp for appointments.",
-    url: "https://sdrc.in/contact",
+    url: "https://www.sdrc.in/contact",
   },
 };
 

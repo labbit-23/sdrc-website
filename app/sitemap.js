@@ -21,7 +21,7 @@ const routes = [
 export default function sitemap() {
   const now = new Date();
   return routes.map((route) => ({
-    url: `https://sdrc.in${route.path}`,
+    url: `https://www.sdrc.in${route.path}`,
     lastModified: now,
     changeFrequency: route.changeFrequency,
     priority: route.priority

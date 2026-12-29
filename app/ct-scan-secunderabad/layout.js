@@ -5,13 +5,13 @@ const pageSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   name: "CT Scan in Secunderabad | SDRC Diagnostics",
-  url: "https://sdrc.in/ct-scan-secunderabad",
+  url: "https://www.sdrc.in/ct-scan-secunderabad",
   description: "CT scan at SDRC Diagnostics, Jade Arcade, Paradise, Secunderabad: brain, sinuses, chest (HRCT) and abdomen, with and without contrast.",
-  isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://sdrc.in" },
+  isPartOf: { "@type": "WebSite", name: "SDRC Diagnostics", url: "https://www.sdrc.in" },
   about: {
     "@type": "MedicalBusiness",
     name: "SDRC Diagnostics",
-    url: "https://sdrc.in",
+    url: "https://www.sdrc.in",
     telephone: siteConfig.phoneSchema,
     address: {
       "@type": "PostalAddress",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "CT Scan in Secunderabad | SDRC Diagnostics",
     description: "Brain, sinuses, chest (HRCT) and abdomen CT scans at Jade Arcade, Paradise. Prices listed; book online.",
-    url: "https://sdrc.in/ct-scan-secunderabad",
+    url: "https://www.sdrc.in/ct-scan-secunderabad",
   },
 };
 

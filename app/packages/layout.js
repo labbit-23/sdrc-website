@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "Full Body Health Checkup in Secunderabad",
     description: "Master Health Checkup from \u20b93,599 (77 parameters) and more health packages at SDRC, Jade Arcade, Paradise, Secunderabad. Book online.",
-    url: "https://sdrc.in/packages",
+    url: "https://www.sdrc.in/packages",
   },
 };
 

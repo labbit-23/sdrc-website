@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "DEXA Body Composition Scan | SDRC Diagnostics",
     description: "Precision body fat %, lean mass and bone density — all in one scan. Available at SDRC Diagnostics, Secunderabad, Hyderabad.",
-    url: "https://sdrc.in/dexa-body-composition",
+    url: "https://www.sdrc.in/dexa-body-composition",
     images: [{ url: "/assets/dexa/fat-heatmap.webp", width: 951, height: 2977, alt: "DEXA fat distribution scan" }],
   },
 };

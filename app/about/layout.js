@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "About SDRC Diagnostics | Est. 1983, Secunderabad",
     description: "40+ years of diagnostic care in Secunderabad, Hyderabad, Telangana. Imaging, cardio-pulmonary, neurology and a full-service pathology lab under one roof.",
-    url: "https://sdrc.in/about",
+    url: "https://www.sdrc.in/about",
   },
 };
 

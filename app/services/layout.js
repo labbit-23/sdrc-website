@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "Diagnostic Services | SDRC Diagnostics Secunderabad",
     description: "CT, X-ray, mammography, DEXA, ultrasound, ECG, pathology and more at SDRC Diagnostics, Paradise, Secunderabad, Hyderabad.",
-    url: "https://sdrc.in/services",
+    url: "https://www.sdrc.in/services",
   },
 };
 

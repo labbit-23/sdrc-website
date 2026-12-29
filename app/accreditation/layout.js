@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "NABL Accreditation | SDRC Diagnostics",
     description: "SDRC Diagnostics, Secunderabad, Hyderabad holds NABL accreditation (ISO 15189:2022). Verified quality standards across all testing phases.",
-    url: "https://sdrc.in/accreditation",
+    url: "https://www.sdrc.in/accreditation",
   },
 };
 

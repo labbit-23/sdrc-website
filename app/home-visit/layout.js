@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "Home Sample Collection | SDRC Diagnostics Secunderabad",
     description: "Book a home visit for blood and urine sample collection in Secunderabad, Hyderabad. Choose a date and slot — our team comes to you.",
-    url: "https://sdrc.in/home-visit",
+    url: "https://www.sdrc.in/home-visit",
   },
 };
 
