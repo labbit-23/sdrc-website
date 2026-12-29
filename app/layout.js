@@ -7,7 +7,7 @@ import RouteAnalytics from "@/components/site/RouteAnalytics";
 import ConsentBanner from "@/components/site/ConsentBanner";
 
 export const metadata = {
-  metadataBase: new URL("https://sdrc.in"),
+  metadataBase: new URL("https://www.sdrc.in"),
   title: {
     default: "SDRC Diagnostics | Diagnostic Centre in Secunderabad",
     template: "%s | SDRC Diagnostics"
@@ -18,7 +18,7 @@ export const metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://sdrc.in",
+    url: "https://www.sdrc.in",
     siteName: "SDRC Diagnostics",
     title: "SDRC Diagnostics",
     description: "Advanced diagnostic centre at Jade Arcade, Secunderabad, Hyderabad, Telangana.",
@@ -51,8 +51,8 @@ export default function RootLayout({ children }) {
     name: "SDRC Diagnostics",
     alternateName: "Secunderabad Diagnostic and Research Centre",
     description: "NABL accredited multi-specialty diagnostic centre in Secunderabad, Hyderabad offering CT, X-ray, mammography, DEXA, ultrasound, ECG, pathology and master health check packages since 1983.",
-    url: "https://sdrc.in",
-    image: "https://sdrc.in/assets/og-sdrc.png",
+    url: "https://www.sdrc.in",
+    image: "https://www.sdrc.in/assets/og-sdrc.png",
     telephone: siteConfig.phoneSchema,
     email: "info@sdrc.in",
     priceRange: "₹₹",
@@ -110,10 +110,10 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "SDRC Diagnostics",
-    url: "https://sdrc.in",
+    url: "https://www.sdrc.in",
     potentialAction: {
       "@type": "SearchAction",
-      target: { "@type": "EntryPoint", urlTemplate: "https://sdrc.in/tests?q={search_term_string}" },
+      target: { "@type": "EntryPoint", urlTemplate: "https://www.sdrc.in/tests?q={search_term_string}" },
       "query-input": "required name=search_term_string"
     }
   };
@@ -122,12 +122,12 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://sdrc.in" },
-      { "@type": "ListItem", position: 2, name: "Services", item: "https://sdrc.in/services" },
-      { "@type": "ListItem", position: 3, name: "Health Packages", item: "https://sdrc.in/packages" },
-      { "@type": "ListItem", position: 4, name: "Book a Test", item: "https://sdrc.in/tests" },
-      { "@type": "ListItem", position: 5, name: "DEXA Body Composition Scan", item: "https://sdrc.in/dexa-body-composition" },
-      { "@type": "ListItem", position: 6, name: "Contact", item: "https://sdrc.in/contact" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.sdrc.in" },
+      { "@type": "ListItem", position: 2, name: "Services", item: "https://www.sdrc.in/services" },
+      { "@type": "ListItem", position: 3, name: "Health Packages", item: "https://www.sdrc.in/packages" },
+      { "@type": "ListItem", position: 4, name: "Book a Test", item: "https://www.sdrc.in/tests" },
+      { "@type": "ListItem", position: 5, name: "DEXA Body Composition Scan", item: "https://www.sdrc.in/dexa-body-composition" },
+      { "@type": "ListItem", position: 6, name: "Contact", item: "https://www.sdrc.in/contact" },
     ]
   };
 

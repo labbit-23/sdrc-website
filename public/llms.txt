@@ -12,7 +12,7 @@ NABL accreditation: ISO 15189:2022 | Certificate no: MC-7820 | Lab code: M-5930
 
 Phone: 080 6545 3111 (alternate: 040 6600 4200)
 Email: info@sdrc.in
-Website: https://sdrc.in
+Website: https://www.sdrc.in
 WhatsApp: Available via website
 
 ## Opening Hours
@@ -73,7 +73,7 @@ Radiation dose: less than 1 microsievert — equivalent to approximately 30 minu
 
 ## Health Check Packages
 
-SDRC offers Master Health Check packages covering basic, cardiac, diabetic, women's wellness and lifestyle panels. Packages include pathology tests, imaging components and physician-friendly reports. Comparison and online booking available at https://sdrc.in/packages.
+SDRC offers Master Health Check packages covering basic, cardiac, diabetic, women's wellness and lifestyle panels. Packages include pathology tests, imaging components and physician-friendly reports. Comparison and online booking available at https://www.sdrc.in/packages.
 
 ## Report Access
 
@@ -83,7 +83,7 @@ Reports are available via print, email, WhatsApp and the SDRC online portal. Wha
 
 Home sample collection is available for select blood and urine tests. A trained phlebotomist is dispatched to the patient's address. Patients can book a date and time slot online or via WhatsApp.
 
-URL: https://sdrc.in/home-visit
+URL: https://www.sdrc.in/home-visit
 
 ## Physiotherapy
 
@@ -99,17 +99,17 @@ Services include:
 
 Physiotherapy consultations are available at Jade Arcade (Paradise), SD Road and Yapral centres. Contact: +91 99634 32132 or via WhatsApp.
 
-URL: https://sdrc.in/physiotherapy
+URL: https://www.sdrc.in/physiotherapy
 
 ## Key URLs
 
-- Home: https://sdrc.in
-- Services: https://sdrc.in/services
-- Health Packages: https://sdrc.in/packages
-- Book a Test: https://sdrc.in/tests
-- DEXA Scan: https://sdrc.in/dexa-body-composition
-- Home Sample Collection: https://sdrc.in/home-visit
-- Physiotherapy: https://sdrc.in/physiotherapy
-- Contact: https://sdrc.in/contact
-- About: https://sdrc.in/about
-- NABL Accreditation: https://sdrc.in/accreditation
+- Home: https://www.sdrc.in
+- Services: https://www.sdrc.in/services
+- Health Packages: https://www.sdrc.in/packages
+- Book a Test: https://www.sdrc.in/tests
+- DEXA Scan: https://www.sdrc.in/dexa-body-composition
+- Home Sample Collection: https://www.sdrc.in/home-visit
+- Physiotherapy: https://www.sdrc.in/physiotherapy
+- Contact: https://www.sdrc.in/contact
+- About: https://www.sdrc.in/about
+- NABL Accreditation: https://www.sdrc.in/accreditation

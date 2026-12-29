@@ -8,7 +8,7 @@ export async function generateMetadata() {
   openGraph: {
     title: "Full Body Health Checkup in Secunderabad",
     description: `Master Health Checkup from ${f.masterPrice} (${f.masterParameters} parameters) and more health packages at SDRC, Jade Arcade, Paradise, Secunderabad. Book online.`,
-    url: "https://sdrc.in/packages",
+    url: "https://www.sdrc.in/packages",
   },
   };
 }

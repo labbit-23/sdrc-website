@@ -11,7 +11,7 @@ export default function robots() {
       { userAgent: "Google-Extended", allow: "/" },
       { userAgent: "Gemini", allow: "/" },
     ],
-    sitemap: "https://sdrc.in/sitemap.xml",
-    host: "https://sdrc.in"
+    sitemap: "https://www.sdrc.in/sitemap.xml",
+    host: "https://www.sdrc.in"
   };
 }

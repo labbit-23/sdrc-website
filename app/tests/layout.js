@@ -5,7 +5,7 @@ export const metadata = {
   openGraph: {
     title: "Book a Diagnostic Test | SDRC Diagnostics Secunderabad",
     description: "Search and book blood tests, urine tests and health panels at SDRC Diagnostics, Secunderabad, Hyderabad. Home collection available.",
-    url: "https://sdrc.in/tests",
+    url: "https://www.sdrc.in/tests",
   },
 };
 
