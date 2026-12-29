@@ -3,7 +3,6 @@
 export const ctScans = [
   { name: "CT Brain (Plain)", price: 2400 },
   { name: "CT Brain (with Contrast)", price: 3500 },
-  { name: "CT Facial Bone", price: 2800 },
   { name: "CT PNS, Coronal & Axial (Plain)", price: 3500 },
   { name: "HRCT Chest (Plain)", price: 4500 },
   { name: "CT Chest (with Contrast) – CECT", price: 7000 },

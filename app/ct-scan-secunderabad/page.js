@@ -25,7 +25,7 @@ export default function CtScanSecunderabadPage() {
             <span className="hero-subline text-[var(--sdrc-orange)]">at Jade Arcade, Paradise</span>
           </h1>
           <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">
-            SDRC Diagnostics offers multi-slice CT scans at our main centre in Paradise, Secunderabad: brain, sinuses and facial bone, chest (HRCT) and abdomen, with and without contrast.
+            SDRC Diagnostics offers multi-slice CT scans at our main centre in Paradise, Secunderabad: brain, sinuses, chest (HRCT) and abdomen, with and without contrast.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Button as={Link} href="/tests?q=CT%20scan">Book a CT scan</Button>
