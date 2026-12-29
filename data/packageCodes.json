@@ -35,22 +35,35 @@
     ]
   },
   "holdSiteValues": {
-    "_note": "Site values kept ON PURPOSE while the Hub lags (the Hub was seeded from this file on 20 Sep). Remove an entry once the Hub matches; the sync script warns when it does. Direction (update the Hub or the site) is Pavan's call, ideally checked against Core's package definition.",
+    "_note": "Site values kept ON PURPOSE while the Hub lags. Each hold applies only while the app still returns `whileAppSays`; the moment the Hub value changes (for example when Core's parameter_count is written in), the app's value wins automatically and the build says so. Parameter counts are meant to come from Core via the Hub, so these holds are temporary.",
     "Fitness & Body Composition (Male)": {
-      "parameters": 35
+      "parameters": {
+        "keep": 35,
+        "whileAppSays": 33
+      }
     },
     "Fitness & Body Composition (Female)": {
-      "parameters": 35
+      "parameters": {
+        "keep": 35,
+        "whileAppSays": 33
+      }
     },
     "Diabetic Monitor": {
-      "parameters": 5,
-      "tests": [
-        "Fasting Blood Sugar",
-        "Post Prandial Blood Sugar",
-        "HbA1c",
-        "eAG (Estimated Average Glucose)",
-        "Creatinine"
-      ]
+      "tests": {
+        "keep": [
+          "Fasting Blood Sugar",
+          "Post Prandial Blood Sugar",
+          "HbA1c",
+          "eAG (Estimated Average Glucose)",
+          "Creatinine"
+        ],
+        "whileAppSays": [
+          "Fasting Blood Sugar",
+          "Post Prandial Blood Sugar",
+          "HbA1c",
+          "Creatinine"
+        ]
+      }
     }
   }
 }
