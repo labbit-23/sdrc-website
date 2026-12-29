@@ -1072,6 +1072,16 @@ export default function PackagesExplorer() {
                     View Sample DEXA Report
                   </Link>
                 ) : null}
+                {Array.isArray(activeVariant.variant.prep) && activeVariant.variant.prep.length > 0 ? (
+                  <div data-export-hide="true" className="mb-2">
+                    <p className="mb-1 text-xs font-bold text-slate-700">Before your test</p>
+                    {activeVariant.variant.prep.map((p, i) => (
+                      <p key={i} className="text-[11px] leading-4 text-slate-600">
+                        {Array.isArray(p.tests) && p.tests.length ? <span className="font-semibold">{p.tests.join(", ")}: </span> : null}{p.text}
+                      </p>
+                    ))}
+                  </div>
+                ) : null}
                 {activeNotes.length > 0 ? (
                   <div data-export-hide="true">
                     <p className="mb-1 text-xs font-bold text-slate-700">Important notes</p>
