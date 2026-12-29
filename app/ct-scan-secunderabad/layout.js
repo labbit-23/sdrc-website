@@ -34,7 +34,7 @@ const pageSchema = {
 };
 
 export const metadata = {
-  title: "CT Scan in Secunderabad | SDRC Diagnostics, Paradise",
+  title: "CT Scan in Secunderabad | SDRC Paradise",
   description:
     "CT scan in Secunderabad at SDRC Diagnostics, Jade Arcade, Paradise: brain, sinuses, facial bone, chest (HRCT) and abdomen, with and without contrast. Prices listed. Book online.",
   alternates: { canonical: "/ct-scan-secunderabad" },

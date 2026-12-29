@@ -34,7 +34,7 @@ const pageSchema = [
 ];
 
 export const metadata = {
-  title: "IV Wellness & Vitamin Therapy in Secunderabad | SDRC Diagnostics",
+  title: "IV Wellness & Vitamin Therapy in Secunderabad",
   description:
     "Doctor-led IV wellness and vitamin therapy in Secunderabad at SDRC, Paradise. Starts with a health panel and a doctor's review. IV therapy from ₹7,999. Enquire on WhatsApp.",
   alternates: { canonical: "/iv-wellness-therapy-secunderabad" },
