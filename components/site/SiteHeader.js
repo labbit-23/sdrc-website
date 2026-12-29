@@ -41,6 +41,7 @@ export default function SiteHeader() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [cartCount, setCartCount] = useState(0);
+  const [closedMenu, setClosedMenu] = useState(null); // dropdown the visitor just picked from: stays shut until the mouse leaves
 
   const items = useMemo(
     () =>
@@ -131,16 +132,24 @@ export default function SiteHeader() {
                 );
               }
               return (
-                <div key={item.href} className="group relative">
-                  <Link href={item.href} className={cls} aria-haspopup="menu">
+                <div key={item.href} className="group relative" onMouseLeave={() => setClosedMenu(null)}>
+                  <Link href={item.href} className={cls} aria-haspopup="menu" onClick={(e) => { setClosedMenu(item.href); e.currentTarget.blur(); }}>
                     {item.label}
                     <FiChevronDown className="size-3.5 opacity-70" aria-hidden="true" />
                   </Link>
-                  <div className="invisible absolute left-0 top-full z-50 min-w-[230px] rounded-xl border border-slate-200 bg-white p-1.5 opacity-0 shadow-[0_12px_30px_rgba(15,23,42,.12)] transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                  <div
+                    className={cn(
+                      "absolute left-0 top-full z-50 min-w-[230px] rounded-xl border border-slate-200 bg-white p-1.5 shadow-[0_12px_30px_rgba(15,23,42,.12)] transition",
+                      closedMenu === item.href
+                        ? "invisible opacity-0"
+                        : "invisible opacity-0 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+                    )}
+                  >
                     {item.children.map((c) => (
                       <Link
                         key={c.href + c.label}
                         href={c.href}
+                        onClick={(e) => { setClosedMenu(item.href); e.currentTarget.blur(); }}
                         className={cn(
                           "block rounded-lg px-3 py-2 text-sm hover:bg-[var(--sdrc-teal-soft)] hover:text-[var(--sdrc-teal-deep)]",
                           pathname === c.href ? "font-bold text-[var(--sdrc-teal-deep)]" : "text-slate-700"
@@ -251,6 +260,7 @@ export default function SiteHeader() {
                         <Link
                           key={c.href + c.label}
                           href={c.href}
+                          onClick={() => setMobileOpen(false)}
                           className={cn("rounded-lg px-2 py-2.5 text-sm", pathname === c.href ? "font-bold text-[var(--sdrc-teal-deep)]" : "text-slate-700")}
                         >
                           {c.label}
